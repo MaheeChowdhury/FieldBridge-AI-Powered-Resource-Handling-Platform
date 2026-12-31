@@ -1,0 +1,185 @@
+1
+00:00:00,450 --> 00:00:07,136
+Every year, vital sustainable development projects stall
+not from a lack of will, but from disconnected resources.
+
+2
+00:00:07,176 --> 00:00:13,268
+Fieldbridge brings NGOs, donors, equipment providers,
+and technical experts into one workspace
+
+3
+00:00:13,308 --> 00:00:17,850
+to identify resource gaps, build coalitions,
+and verify real-world impact.
+
+4
+00:00:18,850 --> 00:00:23,175
+From the Overview dashboard,
+teams track the entire portfolio in real time.
+
+5
+00:00:23,215 --> 00:00:29,156
+Fieldbridge currently coordinates six active projects
+representing $2.2 million in combined budgets,
+
+6
+00:00:29,196 --> 00:00:35,510
+67% funded, and over 66,000 target beneficiaries,
+supported by twelve registered network partners.
+
+7
+00:00:36,210 --> 00:00:40,541
+Those initiatives span four regions
+and ten UN Sustainable Development Goals:
+
+8
+00:00:40,581 --> 00:00:44,278
+solar water filtration in Kenya,
+a community microgrid in Nepal,
+
+9
+00:00:44,318 --> 00:00:47,814
+drip irrigation in Senegal, mobile telemedicine in Peru,
+
+10
+00:00:47,854 --> 00:00:53,660
+offline STEM learning hubs in Vietnam,
+and urban cooling shelters in Jordan, each with live milestones.
+
+11
+00:00:54,360 --> 00:01:00,203
+Inside Projects and Gaps, teams log funding,
+equipment, expertise, and logistics shortfalls—
+
+12
+00:01:00,243 --> 00:01:04,295
+thirteen active gaps totaling
+six hundred seventy-five thousand dollars.
+
+13
+00:01:04,335 --> 00:01:09,454
+On demand, server-side gap analysis audits project briefs
+and surfaces overlooked bottlenecks,
+
+14
+00:01:09,494 --> 00:01:12,240
+which coordinators review before adding
+anything to the backlog.
+
+15
+00:01:12,940 --> 00:01:19,283
+Next, the Smart Matching engine ranks qualified donors,
+providers, and experts across four adjustable weights:
+
+16
+00:01:19,323 --> 00:01:23,191
+skills, location, track record,
+and remaining capacity.
+
+17
+00:01:23,231 --> 00:01:27,486
+Every score is recomputed on the server,
+building multi-partner coalitions,
+
+18
+00:01:27,526 --> 00:01:31,840
+explaining trade-offs, and flagging concurrent
+commitments before outreach even begins.
+
+19
+00:01:32,540 --> 00:01:39,676
+At portfolio scale, Auto-Allocation optimizes scarce capital
+and specialist hours across multiple projects at once.
+
+20
+00:01:39,716 --> 00:01:45,448
+Teams can filter by priority SDG,
+inspect remaining bottlenecks, and preview fairness notes—
+
+21
+00:01:45,488 --> 00:01:50,070
+knowing every transfer is clamped strictly within
+partner capacity before a human commits it.
+
+22
+00:01:50,770 --> 00:01:56,142
+The Partner Directory tracks every organization’s skills,
+past outcomes, and live availability
+
+23
+00:01:56,182 --> 00:01:59,602
+across three donors, four experts,
+and five providers.
+
+24
+00:01:59,642 --> 00:02:06,458
+Complementing it, the Resource Marketplace publishes
+thirteen active funding, equipment, expertise, and logistics listings,
+
+25
+00:02:06,498 --> 00:02:09,920
+complete with structured requests,
+approval workflows, and capacity tracking.
+
+26
+00:02:10,620 --> 00:02:13,989
+At the heart of Fieldbridge is
+the upgraded Collaboration Hub.
+
+27
+00:02:14,029 --> 00:02:18,716
+Teams toggle seamlessly between a detail workspace
+and a four-column pipeline board
+
+28
+00:02:18,756 --> 00:02:22,073
+tracking six live coalitions from draft to verified.
+
+29
+00:02:22,113 --> 00:02:27,638
+Built-in bulk actions send drafts or approve accepted
+contributions atomically, alongside milestones,
+
+30
+00:02:27,678 --> 00:02:30,670
+overdue alerts, evidence attachments,
+and CSV export.
+
+31
+00:02:31,420 --> 00:02:34,112
+Delivery only counts once it is proven.
+
+32
+00:02:34,152 --> 00:02:38,890
+Impact Intelligence tracks seven verification records
+across independent review states,
+
+33
+00:02:38,930 --> 00:02:44,964
+separating private and shared evidence, locking verified
+records, and computing partner reliability scores.
+
+34
+00:02:45,004 --> 00:02:51,710
+Executive reports clearly distinguish self-reported reach
+from independently verified beneficiaries across every SDG.
+
+35
+00:02:52,460 --> 00:02:56,998
+Built on React, TypeScript, and Express
+with server-side Gemini intelligence,
+
+36
+00:02:57,038 --> 00:03:01,378
+Fieldbridge keeps humans in control of every commitment,
+stores zero prompts remotely,
+
+37
+00:03:01,418 --> 00:03:04,073
+and enforces deterministic financial guardrails.
+
+38
+00:03:04,113 --> 00:03:10,260
+That is Fieldbridge: turning fragmented resources into
+coordinated, verified sustainable development impact.

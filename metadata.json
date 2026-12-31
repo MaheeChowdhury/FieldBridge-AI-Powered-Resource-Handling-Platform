@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Fieldbridge",
+  "description": "AI-powered collaboration platform connecting NGOs, donors, resource providers, and technical experts to identify resource gaps, automate resource allocation, and accelerate UN SDG progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

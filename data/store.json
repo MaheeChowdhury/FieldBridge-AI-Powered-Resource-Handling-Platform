@@ -1,0 +1,3925 @@
+{
+  "projects": [
+    {
+      "id": "proj-turkana-water",
+      "code": "FB-2026-014",
+      "title": "Turkana Solar Water Filtration Network",
+      "ngoName": "Rift Valley Water Commons",
+      "region": "East Africa",
+      "country": "Kenya",
+      "summary": "Deploying six solar-powered ultrafiltration kiosks across semi-arid pastoral communities to eliminate waterborne disease and reduce daily collection distance.",
+      "status": "at_risk",
+      "progressPct": 62,
+      "sdgGoals": [
+        6,
+        3,
+        7
+      ],
+      "budgetUsd": 420000,
+      "fundedUsd": 268000,
+      "beneficiariesTarget": 18500,
+      "beneficiariesReached": 10400,
+      "timelineStart": "2026-02-01",
+      "timelineEnd": "2027-01-31",
+      "imageUrl": "/src/assets/images/hero_clean_water_1798689466621.jpg",
+      "leadContact": "Amina Odhiambo",
+      "existingResources": [
+        "4 boreholes surveyed and permitted",
+        "Local community water committees established",
+        "2 of 6 concrete foundation pads completed"
+      ],
+      "milestones": [
+        {
+          "id": "m-1",
+          "title": "Hydrogeological borehole validation",
+          "dueDate": "2026-04-15",
+          "completed": true
+        },
+        {
+          "id": "m-2",
+          "title": "Solar pump procurement & freight",
+          "dueDate": "2026-08-30",
+          "completed": true
+        },
+        {
+          "id": "m-3",
+          "title": "Ultrafiltration commissioning (Sites 3–6)",
+          "dueDate": "2027-01-10",
+          "completed": false
+        }
+      ],
+      "gaps": [
+        {
+          "id": "gap-turkana-1",
+          "title": "Ultrafiltration Membrane Modules (4 units)",
+          "type": "equipment",
+          "severity": "critical",
+          "status": "open",
+          "estimatedValueUsd": 78000,
+          "fulfilledValueUsd": 0,
+          "quantityLabel": "4 industrial UF skids",
+          "requiredSkills": [
+            "Water Filtration",
+            "Solar Pumping",
+            "Hardware Supply"
+          ],
+          "sdgTarget": "SDG 6.1",
+          "rationale": "Four remaining kiosk pads cannot begin flow testing without high-recovery UF membranes.",
+          "createdAt": "2026-12-27T06:59:34.261Z"
+        },
+        {
+          "id": "gap-turkana-2",
+          "title": "Hydro-Mechanical Commissioning Lead",
+          "type": "expertise",
+          "severity": "high",
+          "status": "open",
+          "estimatedValueUsd": 34000,
+          "fulfilledValueUsd": 0,
+          "quantityLabel": "160 specialist hours",
+          "requiredSkills": [
+            "Water Systems Engineering",
+            "SCADA Telemetry",
+            "Field Commissioning"
+          ],
+          "sdgTarget": "SDG 6.4",
+          "rationale": "Local technicians need on-site engineering sign-off and remote pressure-sensor calibration.",
+          "createdAt": "2026-12-28T06:59:34.261Z"
+        },
+        {
+          "id": "gap-turkana-3",
+          "title": "Site 5 & 6 Distribution Piping Grant",
+          "type": "funding",
+          "severity": "medium",
+          "status": "open",
+          "estimatedValueUsd": 40000,
+          "fulfilledValueUsd": 0,
+          "quantityLabel": "$40,000 capital gap",
+          "requiredSkills": [
+            "WASH Infrastructure",
+            "Rural Water Grants"
+          ],
+          "sdgTarget": "SDG 6.1",
+          "rationale": "HDPE trunk line material prices rose 14% due to regional freight fuel surcharges.",
+          "createdAt": "2026-12-29T06:59:34.261Z"
+        }
+      ],
+      "updatedAt": "2026-12-31T00:59:34.261Z"
+    },
+    {
+      "id": "proj-annapurna-grid",
+      "code": "FB-2026-019",
+      "title": "Annapurna Foothills Community Microgrid",
+      "ngoName": "Himalaya Resilient Energy",
+      "region": "South Asia",
+      "country": "Nepal",
+      "summary": "Connecting nine off-grid mountain villages and three health posts to reliable DC-coupled solar microgrids with battery backup for cold-chain vaccines.",
+      "status": "on_track",
+      "progressPct": 74,
+      "sdgGoals": [
+        7,
+        3,
+        13
+      ],
+      "budgetUsd": 540000,
+      "fundedUsd": 425000,
+      "beneficiariesTarget": 12200,
+      "beneficiariesReached": 8900,
+      "timelineStart": "2026-01-15",
+      "timelineEnd": "2026-12-30",
+      "imageUrl": "/src/assets/images/project_solar_microgrid_1798689466684.jpg",
+      "leadContact": "Prakash Gurung",
+      "existingResources": [
+        "180 kW photovoltaic arrays installed",
+        "Village grid cooperatives trained on metering",
+        "National rural energy co-financing approved"
+      ],
+      "milestones": [
+        {
+          "id": "m-4",
+          "title": "Rooftop array mounting (9 villages)",
+          "dueDate": "2026-06-20",
+          "completed": true
+        },
+        {
+          "id": "m-5",
+          "title": "LiFePO4 storage bank installation",
+          "dueDate": "2026-10-15",
+          "completed": false
+        },
+        {
+          "id": "m-6",
+          "title": "Cold-chain clinic load balancing",
+          "dueDate": "2026-12-20",
+          "completed": false
+        }
+      ],
+      "gaps": [
+        {
+          "id": "gap-anna-1",
+          "title": "LiFePO4 Battery Enclosure & Inverters",
+          "type": "equipment",
+          "severity": "high",
+          "status": "open",
+          "estimatedValueUsd": 68000,
+          "fulfilledValueUsd": 0,
+          "quantityLabel": "240 kWh modular pack",
+          "requiredSkills": [
+            "Battery Storage",
+            "Microgrid Hardware",
+            "Solar Energy"
+          ],
+          "sdgTarget": "SDG 7.1",
+          "rationale": "Winter night-time load for vaccine refrigerators requires high-altitude thermal enclosures.",
+          "createdAt": "2026-12-26T06:59:34.261Z"
+        },
+        {
+          "id": "gap-anna-2",
+          "title": "Last-Mile Highland Freight Logistics",
+          "type": "logistics",
+          "severity": "medium",
+          "status": "open",
+          "estimatedValueUsd": 47000,
+          "fulfilledValueUsd": 0,
+          "quantityLabel": "6 monsoon-rated airlift/mule runs",
+          "requiredSkills": [
+            "Mountain Logistics",
+            "Heavy Freight",
+            "South Asia"
+          ],
+          "sdgTarget": "SDG 9.1",
+          "rationale": "Secondary feeder roads remain washed out until post-monsoon grading concludes.",
+          "createdAt": "2026-12-28T14:59:34.261Z"
+        }
+      ],
+      "updatedAt": "2026-12-30T16:59:34.261Z"
+    },
+    {
+      "id": "proj-sahel-ag",
+      "code": "FB-2026-022",
+      "title": "Sahel Precision Drip Irrigation Cooperative",
+      "ngoName": "Dryland Harvest Alliance",
+      "region": "West Africa",
+      "country": "Senegal",
+      "summary": "Equipping 420 smallholder women-led farms with solar drip-irrigation lines and low-cost soil moisture sensors to double dry-season vegetable yields.",
+      "status": "active",
+      "progressPct": 48,
+      "sdgGoals": [
+        2,
+        5,
+        13
+      ],
+      "budgetUsd": 310000,
+      "fundedUsd": 162000,
+      "beneficiariesTarget": 6400,
+      "beneficiariesReached": 2800,
+      "timelineStart": "2026-03-01",
+      "timelineEnd": "2027-04-30",
+      "imageUrl": "/src/assets/images/project_climate_ag_1798689469185.jpg",
+      "leadContact": "Fatou Ndiaye",
+      "existingResources": [
+        "420 cooperative farm plots mapped via drone GIS",
+        "Regional agronomy extension trainers assigned",
+        "Seed bank stock secured for 2 harvest cycles"
+      ],
+      "milestones": [
+        {
+          "id": "m-7",
+          "title": "Cooperative land mapping & sensor plan",
+          "dueDate": "2026-05-15",
+          "completed": true
+        },
+        {
+          "id": "m-8",
+          "title": "Mainline drip deployment (Phase 1)",
+          "dueDate": "2026-09-30",
+          "completed": false
+        },
+        {
+          "id": "m-9",
+          "title": "Yield verification & market linkage",
+          "dueDate": "2027-03-15",
+          "completed": false
+        }
+      ],
+      "gaps": [
+        {
+          "id": "gap-sahel-1",
+          "title": "Dry-Season Expansion Capital Pool",
+          "type": "funding",
+          "severity": "critical",
+          "status": "open",
+          "estimatedValueUsd": 92000,
+          "fulfilledValueUsd": 0,
+          "quantityLabel": "$92,000 working capital",
+          "requiredSkills": [
+            "Food Security",
+            "Climate Agriculture",
+            "Women Cooperatives"
+          ],
+          "sdgTarget": "SDG 2.3",
+          "rationale": "Phase 2 farm plots must be piped before peak dry season to avoid a full lost harvest.",
+          "createdAt": "2026-12-27T22:59:34.261Z"
+        },
+        {
+          "id": "gap-sahel-2",
+          "title": "IoT Soil Moisture & LoRaWAN Specialist",
+          "type": "expertise",
+          "severity": "high",
+          "status": "open",
+          "estimatedValueUsd": 26000,
+          "fulfilledValueUsd": 0,
+          "quantityLabel": "120 specialist hours",
+          "requiredSkills": [
+            "Agronomy Data",
+            "IoT Sensors",
+            "Climate Modeling"
+          ],
+          "sdgTarget": "SDG 13.1",
+          "rationale": "Sensor gateways need calibration to local sandy loam profiles and SMS farmer alerts.",
+          "createdAt": "2026-12-29T04:59:34.261Z"
+        }
+      ],
+      "updatedAt": "2026-12-30T08:59:34.261Z"
+    },
+    {
+      "id": "proj-andean-health",
+      "code": "FB-2026-027",
+      "title": "Andean Mobile Telemedicine Network",
+      "ngoName": "Salud Cordillera Foundation",
+      "region": "Latin America",
+      "country": "Peru",
+      "summary": "Operating solar-equipped mobile clinics with satellite backhaul to deliver prenatal diagnostics, chronic disease triage, and maternal referrals in Cusco highlands.",
+      "status": "on_track",
+      "progressPct": 81,
+      "sdgGoals": [
+        3,
+        10,
+        5
+      ],
+      "budgetUsd": 385000,
+      "fundedUsd": 318000,
+      "beneficiariesTarget": 15000,
+      "beneficiariesReached": 11800,
+      "timelineStart": "2025-11-01",
+      "timelineEnd": "2026-12-15",
+      "imageUrl": "/src/assets/images/project_mobile_health_1798689469456.jpg",
+      "leadContact": "Dr. Mateo Quispe",
+      "existingResources": [
+        "3 converted solar clinic vans operational",
+        "14 Quechua-speaking community nurses trained",
+        "Ministry of Health referral protocol signed"
+      ],
+      "milestones": [
+        {
+          "id": "m-10",
+          "title": "Fleet outfitting & satellite links",
+          "dueDate": "2026-02-28",
+          "completed": true
+        },
+        {
+          "id": "m-11",
+          "title": "10,000th maternal screening reached",
+          "dueDate": "2026-08-20",
+          "completed": true
+        },
+        {
+          "id": "m-12",
+          "title": "Portable ultrasound unit upgrade",
+          "dueDate": "2026-11-30",
+          "completed": false
+        }
+      ],
+      "gaps": [
+        {
+          "id": "gap-andean-1",
+          "title": "Handheld Ultrasound & Diagnostic Kits",
+          "type": "equipment",
+          "severity": "high",
+          "status": "open",
+          "estimatedValueUsd": 45000,
+          "fulfilledValueUsd": 0,
+          "quantityLabel": "6 ruggedized point-of-care kits",
+          "requiredSkills": [
+            "Medical Devices",
+            "Maternal Health",
+            "Diagnostics"
+          ],
+          "sdgTarget": "SDG 3.1",
+          "rationale": "Expanding screening coverage to 5 additional highland valleys requires portable imaging.",
+          "createdAt": "2026-12-29T16:59:34.261Z"
+        },
+        {
+          "id": "gap-andean-2",
+          "title": "Telehealth Interoperability & FHIR Audit",
+          "type": "expertise",
+          "severity": "medium",
+          "status": "open",
+          "estimatedValueUsd": 22000,
+          "fulfilledValueUsd": 0,
+          "quantityLabel": "90 specialist hours",
+          "requiredSkills": [
+            "Health Informatics",
+            "FHIR APIs",
+            "Offline Sync"
+          ],
+          "sdgTarget": "SDG 3.8",
+          "rationale": "Offline-first tablet records must sync reliably into the regional hospital EHR.",
+          "createdAt": "2026-12-30T02:59:34.261Z"
+        }
+      ],
+      "updatedAt": "2026-12-30T21:59:34.261Z"
+    },
+    {
+      "id": "proj-mekong-edu",
+      "code": "FB-2026-031",
+      "title": "Mekong Delta Offline STEM Learning Hubs",
+      "ngoName": "Delta Futures Trust",
+      "region": "Southeast Asia",
+      "country": "Vietnam",
+      "summary": "Establishing 18 flood-resilient classroom hubs equipped with low-power tablets, local curriculum servers, and teacher mentorship for rural coastal students.",
+      "status": "active",
+      "progressPct": 55,
+      "sdgGoals": [
+        4,
+        10,
+        9
+      ],
+      "budgetUsd": 265000,
+      "fundedUsd": 175000,
+      "beneficiariesTarget": 4800,
+      "beneficiariesReached": 2450,
+      "timelineStart": "2026-02-10",
+      "timelineEnd": "2027-02-28",
+      "leadContact": "Linh Tran",
+      "existingResources": [
+        "10 coastal schools signed site-hosting agreements",
+        "Localized bilingual STEM curriculum completed",
+        "Local university teacher fellows recruited"
+      ],
+      "milestones": [
+        {
+          "id": "m-13",
+          "title": "Curriculum localization completed",
+          "dueDate": "2026-05-01",
+          "completed": true
+        },
+        {
+          "id": "m-14",
+          "title": "Hub server & tablet rollout (18 schools)",
+          "dueDate": "2026-10-30",
+          "completed": false
+        }
+      ],
+      "gaps": [
+        {
+          "id": "gap-mekong-1",
+          "title": "Low-Power Rugged Student Tablets (320 units)",
+          "type": "equipment",
+          "severity": "high",
+          "status": "open",
+          "estimatedValueUsd": 56000,
+          "fulfilledValueUsd": 0,
+          "quantityLabel": "320 IP65 tablets",
+          "requiredSkills": [
+            "EdTech Hardware",
+            "Offline Learning",
+            "Supply Chain"
+          ],
+          "sdgTarget": "SDG 4.4",
+          "rationale": "Eight remaining hubs lack devices ahead of the new academic semester.",
+          "createdAt": "2026-12-27T12:59:34.261Z"
+        },
+        {
+          "id": "gap-mekong-2",
+          "title": "Teacher Mentorship & Cohort Stipend Fund",
+          "type": "funding",
+          "severity": "medium",
+          "status": "open",
+          "estimatedValueUsd": 34000,
+          "fulfilledValueUsd": 0,
+          "quantityLabel": "$34,000 stipend pool",
+          "requiredSkills": [
+            "Education Grants",
+            "STEM Literacy",
+            "Southeast Asia"
+          ],
+          "sdgTarget": "SDG 4.c",
+          "rationale": "Covers 12 months of peer coaching and digital pedagogy workshops.",
+          "createdAt": "2026-12-28T18:59:34.261Z"
+        }
+      ],
+      "updatedAt": "2026-12-29T22:59:34.261Z"
+    },
+    {
+      "id": "proj-jordan-housing",
+      "code": "FB-2026-035",
+      "title": "Amman Urban Cooling & Refugee Shelter Retrofit",
+      "ngoName": "Levant Civic Shelter",
+      "region": "MENA",
+      "country": "Jordan",
+      "summary": "Retrofitting 150 densely populated family shelters with reflective cool roofs, passive ventilation shafts, and metered rainwater cisterns against extreme heatwaves.",
+      "status": "at_risk",
+      "progressPct": 39,
+      "sdgGoals": [
+        11,
+        13,
+        6
+      ],
+      "budgetUsd": 295000,
+      "fundedUsd": 132000,
+      "beneficiariesTarget": 9200,
+      "beneficiariesReached": 3100,
+      "timelineStart": "2026-04-01",
+      "timelineEnd": "2027-03-31",
+      "leadContact": "Tariq Al-Mansoor",
+      "existingResources": [
+        "Thermal imaging audit finished across 150 homes",
+        "Municipal building retrofit waivers secured",
+        "Youth carpentry training crew certified"
+      ],
+      "milestones": [
+        {
+          "id": "m-15",
+          "title": "Thermal baseline & structural survey",
+          "dueDate": "2026-06-01",
+          "completed": true
+        },
+        {
+          "id": "m-16",
+          "title": "Phase 1 cool-roof coating (60 homes)",
+          "dueDate": "2026-09-15",
+          "completed": false
+        }
+      ],
+      "gaps": [
+        {
+          "id": "gap-jordan-1",
+          "title": "Reflective Coating & Insulation Capital",
+          "type": "funding",
+          "severity": "critical",
+          "status": "open",
+          "estimatedValueUsd": 115000,
+          "fulfilledValueUsd": 0,
+          "quantityLabel": "$115,000 retrofit fund",
+          "requiredSkills": [
+            "Urban Resilience",
+            "Climate Adaptation",
+            "MENA"
+          ],
+          "sdgTarget": "SDG 11.1",
+          "rationale": "Summer indoor temperatures exceed 41°C; urgent funding required prior to peak heat.",
+          "createdAt": "2026-12-30T10:59:34.261Z"
+        },
+        {
+          "id": "gap-jordan-2",
+          "title": "Structural Thermal Engineer Review",
+          "type": "expertise",
+          "severity": "medium",
+          "status": "open",
+          "estimatedValueUsd": 18000,
+          "fulfilledValueUsd": 0,
+          "quantityLabel": "75 specialist hours",
+          "requiredSkills": [
+            "Passive Cooling",
+            "Structural Engineering",
+            "Cistern Design"
+          ],
+          "sdgTarget": "SDG 11.b",
+          "rationale": "Needed to verify roof-load limits before mounting rainwater storage tanks.",
+          "createdAt": "2026-12-30T14:59:34.261Z"
+        }
+      ],
+      "updatedAt": "2026-12-31T02:59:34.261Z"
+    }
+  ],
+  "partners": [
+    {
+      "id": "part-sarah-jenkins",
+      "name": "Sarah Jenkins, P.E.",
+      "organization": "BlueCurrent Hydro Engineering",
+      "role": "expert",
+      "region": "East Africa",
+      "country": "Kenya / UK",
+      "avatarUrl": "/src/assets/images/avatar_expert_lead_1798689467372.jpg",
+      "summary": "Licensed civil and water systems engineer specializing in off-grid ultrafiltration commissioning, solar pumping hydraulics, and SCADA telemetry in arid zones.",
+      "skills": [
+        "Water Systems Engineering",
+        "Water Filtration",
+        "SCADA Telemetry",
+        "Field Commissioning",
+        "Solar Pumping"
+      ],
+      "sdgFocus": [
+        6,
+        3,
+        7
+      ],
+      "capacityLabel": "220 hrs available Q1",
+      "availableUsd": 0,
+      "availableHours": 220,
+      "responseTimeDays": 2,
+      "availability": "available",
+      "email": "s.jenkins@bluecurrent-eng.org",
+      "reliabilityPct": 98,
+      "completedCollaborations": 14,
+      "pastContributions": [
+        {
+          "projectTitle": "Garissa Borehole Solar Retrofit",
+          "region": "East Africa",
+          "sdg": 6,
+          "type": "expertise",
+          "valueLabel": "180 engineering hrs",
+          "year": 2025,
+          "outcome": "Reduced pump downtime by 64% across 9,200 residents."
+        },
+        {
+          "projectTitle": "Kajiado School WASH Telemetry",
+          "region": "East Africa",
+          "sdg": 6,
+          "type": "expertise",
+          "valueLabel": "110 engineering hrs",
+          "year": 2024,
+          "outcome": "Automated chlorine dosing and flow alerts for 11 schools."
+        }
+      ]
+    },
+    {
+      "id": "part-david-takahashi",
+      "name": "David Takahashi",
+      "organization": "Pacific Horizon Impact Fund",
+      "role": "donor",
+      "region": "Global",
+      "country": "Singapore / Japan",
+      "avatarUrl": "/src/assets/images/avatar_donor_director_1798689469063.jpg",
+      "summary": "Philanthropic capital director backing resilient clean water, climate-adaptive smallholder farming, and urban cooling infrastructure with fast tranche disbursements.",
+      "skills": [
+        "WASH Infrastructure",
+        "Climate Adaptation",
+        "Rural Water Grants",
+        "Food Security",
+        "Urban Resilience"
+      ],
+      "sdgFocus": [
+        6,
+        2,
+        11,
+        13
+      ],
+      "capacityLabel": "$285k unallocated pool",
+      "availableUsd": 285000,
+      "availableHours": 0,
+      "responseTimeDays": 4,
+      "availability": "available",
+      "email": "dtakahashi@pacifichorizon.fund",
+      "reliabilityPct": 96,
+      "completedCollaborations": 21,
+      "pastContributions": [
+        {
+          "projectTitle": "Mombasa Peri-Urban Water Tranche",
+          "region": "East Africa",
+          "sdg": 6,
+          "type": "funding",
+          "valueLabel": "$140,000 grant",
+          "year": 2025,
+          "outcome": "Delivered piped kiosks to 14,500 residents 3 weeks ahead of plan."
+        },
+        {
+          "projectTitle": "Mindanao Flood-Resilient Seeds",
+          "region": "Southeast Asia",
+          "sdg": 2,
+          "type": "funding",
+          "valueLabel": "$95,000 grant",
+          "year": 2025,
+          "outcome": "Lifted dry-season farm revenue by 38% across 610 households."
+        }
+      ]
+    },
+    {
+      "id": "part-aquapure-supply",
+      "name": "Helios & AquaPure Equipment Pool",
+      "organization": "AquaPure Humanitarian Logistics",
+      "role": "provider",
+      "region": "East Africa",
+      "country": "Germany / Kenya Hub",
+      "summary": "Regional equipment warehouse supplying modular ultrafiltration skids, HDPE piping, solar pump inverters, and field spare-parts kits with Nairobi customs clearance.",
+      "skills": [
+        "Water Filtration",
+        "Hardware Supply",
+        "Solar Pumping",
+        "Supply Chain",
+        "WASH Infrastructure"
+      ],
+      "sdgFocus": [
+        6,
+        7,
+        9
+      ],
+      "capacityLabel": "$155k stock credit · 6 UF skids",
+      "availableUsd": 155000,
+      "availableHours": 40,
+      "responseTimeDays": 3,
+      "availability": "available",
+      "email": "dispatch@aquapure-relief.org",
+      "reliabilityPct": 94,
+      "completedCollaborations": 17,
+      "equipmentInventory": [
+        "6x Solar UF-400 Membrane Skids",
+        "4,200m HDPE Distribution Pipe",
+        "14x MPPT Pump Controllers"
+      ],
+      "pastContributions": [
+        {
+          "projectTitle": "Northern Uganda Water Kiosks",
+          "region": "East Africa",
+          "sdg": 6,
+          "type": "equipment",
+          "valueLabel": "5 UF skids ($98k)",
+          "year": 2025,
+          "outcome": "Delivered and passed water quality testing in 26 days."
+        }
+      ]
+    },
+    {
+      "id": "part-nordic-solar",
+      "name": "SolGrid Hardware Cooperative",
+      "organization": "Nordic Clean Power Trust",
+      "role": "provider",
+      "region": "South Asia",
+      "country": "Denmark / India Hub",
+      "summary": "Clean energy equipment provider maintaining pre-staged LiFePO4 battery modules, rugged hybrid inverters, and high-altitude thermal racks for rural microgrids.",
+      "skills": [
+        "Battery Storage",
+        "Microgrid Hardware",
+        "Solar Energy",
+        "Hardware Supply"
+      ],
+      "sdgFocus": [
+        7,
+        13,
+        3
+      ],
+      "capacityLabel": "$140k hardware allocation",
+      "availableUsd": 140000,
+      "availableHours": 30,
+      "responseTimeDays": 5,
+      "availability": "available",
+      "email": "partners@solgrid-coop.org",
+      "reliabilityPct": 95,
+      "completedCollaborations": 12,
+      "equipmentInventory": [
+        "320 kWh LiFePO4 Modular Packs",
+        "12x 15kW Hybrid Inverters",
+        "Thermal Enclosures"
+      ],
+      "pastContributions": [
+        {
+          "projectTitle": "Ladakh Winter Health Microgrid",
+          "region": "South Asia",
+          "sdg": 7,
+          "type": "equipment",
+          "valueLabel": "180 kWh storage ($58k)",
+          "year": 2025,
+          "outcome": "99.4% uptime achieved through sub-zero winter months."
+        }
+      ]
+    },
+    {
+      "id": "part-atlas-freight",
+      "name": "Meridian Highland Logistics",
+      "organization": "Meridian Field Freight",
+      "role": "provider",
+      "region": "South Asia",
+      "country": "Nepal / Thailand",
+      "summary": "Last-mile humanitarian transport specialist handling mountain airlifts, monsoon-resilient staging hubs, and cross-border customs for sensitive technical gear.",
+      "skills": [
+        "Mountain Logistics",
+        "Heavy Freight",
+        "South Asia",
+        "Supply Chain"
+      ],
+      "sdgFocus": [
+        9,
+        7,
+        3,
+        17
+      ],
+      "capacityLabel": "$90k freight credit · 12 air/road legs",
+      "availableUsd": 90000,
+      "availableHours": 60,
+      "responseTimeDays": 2,
+      "availability": "available",
+      "email": "ops@meridianfreight.org",
+      "reliabilityPct": 92,
+      "completedCollaborations": 19,
+      "equipmentInventory": [
+        "4x All-Terrain Utility Trucks",
+        "Helicopter Sling Crates",
+        "Cold-Chain Containers"
+      ],
+      "pastContributions": [
+        {
+          "projectTitle": "Dolakha Clinic Solar Delivery",
+          "region": "South Asia",
+          "sdg": 7,
+          "type": "logistics",
+          "valueLabel": "8 highland legs ($41k)",
+          "year": 2025,
+          "outcome": "Zero hardware damage during active monsoon transport."
+        }
+      ]
+    },
+    {
+      "id": "part-verbena-foundation",
+      "name": "Verbena Climate & Equity Foundation",
+      "organization": "Verbena Foundation",
+      "role": "donor",
+      "region": "West Africa",
+      "country": "France / Senegal",
+      "summary": "Multi-year catalytic grantmaker prioritizing women-led dryland agriculture, urban heat resilience, and community education stipends across Africa and MENA.",
+      "skills": [
+        "Food Security",
+        "Climate Agriculture",
+        "Women Cooperatives",
+        "Education Grants",
+        "Urban Resilience",
+        "MENA"
+      ],
+      "sdgFocus": [
+        2,
+        5,
+        4,
+        11,
+        13
+      ],
+      "capacityLabel": "$220k unallocated pool",
+      "availableUsd": 220000,
+      "availableHours": 0,
+      "responseTimeDays": 6,
+      "availability": "available",
+      "email": "grants@verbena-foundation.org",
+      "reliabilityPct": 97,
+      "completedCollaborations": 26,
+      "pastContributions": [
+        {
+          "projectTitle": "Thiès Women Market Gardens",
+          "region": "West Africa",
+          "sdg": 2,
+          "type": "funding",
+          "valueLabel": "$112,000 grant",
+          "year": 2025,
+          "outcome": "Doubled household vegetable output across 290 farms."
+        },
+        {
+          "projectTitle": "Marrakech Cool Roof Pilot",
+          "region": "MENA",
+          "sdg": 11,
+          "type": "funding",
+          "valueLabel": "$74,000 grant",
+          "year": 2024,
+          "outcome": "Cut peak afternoon indoor temperatures by 5.2°C."
+        }
+      ]
+    },
+    {
+      "id": "part-dr-kofi-mensah",
+      "name": "Dr. Kofi Mensah",
+      "organization": "West Africa AgroData Lab",
+      "role": "expert",
+      "region": "West Africa",
+      "country": "Ghana / Senegal",
+      "summary": "Precision agronomist and LoRaWAN sensor architect deploying low-cost soil moisture telemetry and SMS irrigation advisory services for smallholder cooperatives.",
+      "skills": [
+        "Agronomy Data",
+        "IoT Sensors",
+        "Climate Modeling",
+        "Climate Agriculture"
+      ],
+      "sdgFocus": [
+        2,
+        13,
+        9
+      ],
+      "capacityLabel": "160 hrs available Q1",
+      "availableUsd": 0,
+      "availableHours": 160,
+      "responseTimeDays": 2,
+      "availability": "available",
+      "email": "k.mensah@agrodatalab.org",
+      "reliabilityPct": 96,
+      "completedCollaborations": 11,
+      "pastContributions": [
+        {
+          "projectTitle": "Tamale Smart Drip Network",
+          "region": "West Africa",
+          "sdg": 2,
+          "type": "expertise",
+          "valueLabel": "140 engineering hrs",
+          "year": 2025,
+          "outcome": "Reduced irrigation water draw by 31% while increasing yield."
+        }
+      ]
+    },
+    {
+      "id": "part-medbridge-devices",
+      "name": "MedBridge Portable Diagnostics",
+      "organization": "MedBridge Global",
+      "role": "provider",
+      "region": "Latin America",
+      "country": "Colombia / Peru",
+      "summary": "Non-profit medical supply consortium sourcing ruggedized handheld ultrasound probes, maternal screening kits, and cold-chain monitors across the Andes.",
+      "skills": [
+        "Medical Devices",
+        "Maternal Health",
+        "Diagnostics",
+        "Supply Chain"
+      ],
+      "sdgFocus": [
+        3,
+        5,
+        10
+      ],
+      "capacityLabel": "$105k device stock credit",
+      "availableUsd": 105000,
+      "availableHours": 25,
+      "responseTimeDays": 3,
+      "availability": "available",
+      "email": "supply@medbridge-latam.org",
+      "reliabilityPct": 97,
+      "completedCollaborations": 15,
+      "equipmentInventory": [
+        "9x Handheld Ultrasound Kits",
+        "16x Maternal Screening Packs",
+        "22x Solar Vaccine Coolers"
+      ],
+      "pastContributions": [
+        {
+          "projectTitle": "Puno Highland Prenatal Route",
+          "region": "Latin America",
+          "sdg": 3,
+          "type": "equipment",
+          "valueLabel": "4 ultrasound kits ($31k)",
+          "year": 2025,
+          "outcome": "Improved early high-risk referral detection by 49%."
+        }
+      ]
+    },
+    {
+      "id": "part-elena-morales",
+      "name": "Elena Morales",
+      "organization": "Andes Digital Health Collective",
+      "role": "expert",
+      "region": "Latin America",
+      "country": "Peru / Chile",
+      "summary": "Clinical software architect experienced in HL7 FHIR interoperability, offline-first mobile health sync, and Ministry of Health security compliance.",
+      "skills": [
+        "Health Informatics",
+        "FHIR APIs",
+        "Offline Sync",
+        "Maternal Health"
+      ],
+      "sdgFocus": [
+        3,
+        9,
+        10
+      ],
+      "capacityLabel": "140 hrs available Q1",
+      "availableUsd": 0,
+      "availableHours": 140,
+      "responseTimeDays": 1,
+      "availability": "available",
+      "email": "elena@andesdigitalhealth.org",
+      "reliabilityPct": 99,
+      "completedCollaborations": 13,
+      "pastContributions": [
+        {
+          "projectTitle": "Cusco Maternal Registry Sync",
+          "region": "Latin America",
+          "sdg": 3,
+          "type": "expertise",
+          "valueLabel": "120 engineering hrs",
+          "year": 2025,
+          "outcome": "Cut duplicate clinic records by 82% over satellite links."
+        }
+      ]
+    },
+    {
+      "id": "part-pacific-edtech",
+      "name": "OpenBridge Learning Hardware",
+      "organization": "Southeast Asia EdTech Commons",
+      "role": "provider",
+      "region": "Southeast Asia",
+      "country": "Vietnam / Singapore",
+      "summary": "Refurbished and ruggedized IP65 classroom tablet depot preloading offline STEM libraries and local language learning software for coastal schools.",
+      "skills": [
+        "EdTech Hardware",
+        "Offline Learning",
+        "Supply Chain",
+        "Southeast Asia"
+      ],
+      "sdgFocus": [
+        4,
+        9,
+        10
+      ],
+      "capacityLabel": "$85k tablet credit · 450 units",
+      "availableUsd": 85000,
+      "availableHours": 20,
+      "responseTimeDays": 3,
+      "availability": "available",
+      "email": "hubs@openbridge-sea.org",
+      "reliabilityPct": 93,
+      "completedCollaborations": 10,
+      "equipmentInventory": [
+        "450x IP65 Student Tablets",
+        "24x Offline RasPi Classroom Servers"
+      ],
+      "pastContributions": [
+        {
+          "projectTitle": "Can Tho Primary STEM Hubs",
+          "region": "Southeast Asia",
+          "sdg": 4,
+          "type": "equipment",
+          "valueLabel": "240 tablets ($42k)",
+          "year": 2025,
+          "outcome": "Served 3,100 students across 9 monsoon-affected schools."
+        }
+      ]
+    },
+    {
+      "id": "part-omar-haddad",
+      "name": "Omar Haddad",
+      "organization": "Civic Heat Architecture Lab",
+      "role": "expert",
+      "region": "MENA",
+      "country": "Jordan",
+      "summary": "Structural and passive cooling engineer leading urban heat-island retrofits, cool-roof load calculations, and residential rainwater harvesting systems.",
+      "skills": [
+        "Passive Cooling",
+        "Structural Engineering",
+        "Cistern Design",
+        "Urban Resilience",
+        "MENA"
+      ],
+      "sdgFocus": [
+        11,
+        13,
+        6
+      ],
+      "capacityLabel": "110 hrs available Q1",
+      "availableUsd": 0,
+      "availableHours": 110,
+      "responseTimeDays": 2,
+      "availability": "available",
+      "email": "o.haddad@civicheat.org",
+      "reliabilityPct": 95,
+      "completedCollaborations": 9,
+      "pastContributions": [
+        {
+          "projectTitle": "Irbid Shelter Thermal Retrofits",
+          "region": "MENA",
+          "sdg": 11,
+          "type": "expertise",
+          "valueLabel": "95 engineering hrs",
+          "year": 2025,
+          "outcome": "Certified 88 rooftop cisterns for seismic and load safety."
+        }
+      ]
+    },
+    {
+      "id": "part-horizon-edu-fund",
+      "name": "Southeast Asia Opportunity Endowment",
+      "organization": "Opportunity Endowment",
+      "role": "donor",
+      "region": "Southeast Asia",
+      "country": "Malaysia / Vietnam",
+      "summary": "Education-focused endowment funding rural teacher coaching, STEM stipends, and resilient school infrastructure across the Mekong and maritime Southeast Asia.",
+      "skills": [
+        "Education Grants",
+        "STEM Literacy",
+        "Southeast Asia",
+        "Offline Learning"
+      ],
+      "sdgFocus": [
+        4,
+        5,
+        8,
+        10
+      ],
+      "capacityLabel": "$130k unallocated pool",
+      "availableUsd": 130000,
+      "availableHours": 0,
+      "responseTimeDays": 5,
+      "availability": "limited",
+      "email": "awards@sea-endowment.org",
+      "reliabilityPct": 94,
+      "completedCollaborations": 16,
+      "pastContributions": [
+        {
+          "projectTitle": "Mekong Teacher Fellowship 2025",
+          "region": "Southeast Asia",
+          "sdg": 4,
+          "type": "funding",
+          "valueLabel": "$54,000 stipends",
+          "year": 2025,
+          "outcome": "Maintained 94% teacher retention across 16 rural schools."
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "match-seed-1",
+      "projectId": "proj-turkana-water",
+      "projectTitle": "Turkana Solar Water Filtration Network",
+      "gapId": "gap-turkana-1",
+      "gapTitle": "Ultrafiltration Membrane Modules (4 units)",
+      "partnerId": "part-aquapure-supply",
+      "partnerName": "Helios & AquaPure Equipment Pool",
+      "partnerRole": "provider",
+      "compositeScore": 95,
+      "skillsScore": 96,
+      "locationScore": 98,
+      "trackRecordScore": 94,
+      "capacityScore": 92,
+      "proposedSupport": "4x Solar UF-400 Membrane Skids from Nairobi hub",
+      "estimatedCoverageUsd": 78000,
+      "rationale": "Direct regional inventory match in Nairobi with proven Northern Uganda delivery history.",
+      "status": "proposed",
+      "createdAt": "2026-12-30T18:59:34.261Z"
+    },
+    {
+      "id": "match-seed-2",
+      "projectId": "proj-andean-health",
+      "projectTitle": "Andean Mobile Telemedicine Network",
+      "gapId": "gap-andean-2",
+      "gapTitle": "Telehealth Interoperability & FHIR Audit",
+      "partnerId": "part-elena-morales",
+      "partnerName": "Elena Morales",
+      "partnerRole": "expert",
+      "compositeScore": 97,
+      "skillsScore": 98,
+      "locationScore": 99,
+      "trackRecordScore": 99,
+      "capacityScore": 91,
+      "proposedSupport": "90 engineering hours on offline-first FHIR sync audit",
+      "estimatedCoverageUsd": 22000,
+      "rationale": "Already led the Cusco Maternal Registry Sync with zero downtime on satellite links.",
+      "status": "approved",
+      "createdAt": "2026-12-30T11:59:34.261Z"
+    }
+  ],
+  "allocations": [
+    {
+      "id": "batch-seed-1",
+      "committedAt": "2026-12-24T06:59:34.261Z",
+      "strategySummary": "Prioritized pre-monsoon borehole foundations and Andean maternal clinic fleet completion.",
+      "totalAllocatedUsd": 118000,
+      "totalAllocatedHours": 140,
+      "itemsCount": 3,
+      "items": [
+        {
+          "id": "alloc-hist-1",
+          "projectId": "proj-turkana-water",
+          "projectTitle": "Turkana Solar Water Filtration Network",
+          "gapId": "hist-gap-1",
+          "gapTitle": "Solar borehole pump controllers",
+          "gapType": "equipment",
+          "gapSeverity": "high",
+          "partnerId": "part-aquapure-supply",
+          "partnerName": "Helios & AquaPure Equipment Pool",
+          "partnerRole": "provider",
+          "allocationType": "equipment",
+          "allocatedUsd": 48000,
+          "allocatedHours": 0,
+          "resourceSummary": "6 MPPT pump controllers dispatched",
+          "sdgGoals": [
+            6,
+            7
+          ],
+          "impactEfficiencyScore": 93,
+          "rationale": "Eliminated dry-run pump failures across first two kiosks."
+        },
+        {
+          "id": "alloc-hist-2",
+          "projectId": "proj-andean-health",
+          "projectTitle": "Andean Mobile Telemedicine Network",
+          "gapId": "hist-gap-2",
+          "gapTitle": "Mobile clinic satellite terminals",
+          "gapType": "funding",
+          "gapSeverity": "high",
+          "partnerId": "part-david-takahashi",
+          "partnerName": "David Takahashi",
+          "partnerRole": "donor",
+          "allocationType": "funding",
+          "allocatedUsd": 70000,
+          "allocatedHours": 0,
+          "resourceSummary": "$70,000 equipment completion tranche",
+          "sdgGoals": [
+            3,
+            10
+          ],
+          "impactEfficiencyScore": 91,
+          "rationale": "Enabled 10,000th highland maternal screening ahead of schedule."
+        },
+        {
+          "id": "alloc-hist-3",
+          "projectId": "proj-sahel-ag",
+          "projectTitle": "Sahel Precision Drip Irrigation Cooperative",
+          "gapId": "hist-gap-3",
+          "gapTitle": "Drone GIS baseline plot mapping",
+          "gapType": "expertise",
+          "gapSeverity": "medium",
+          "partnerId": "part-dr-kofi-mensah",
+          "partnerName": "Dr. Kofi Mensah",
+          "partnerRole": "expert",
+          "allocationType": "expertise",
+          "allocatedUsd": 0,
+          "allocatedHours": 140,
+          "resourceSummary": "140 agronomy GIS hours committed",
+          "sdgGoals": [
+            2,
+            13
+          ],
+          "impactEfficiencyScore": 89,
+          "rationale": "Mapped 420 smallholder plots for Phase 1 drip mainline layout."
+        }
+      ]
+    }
+  ],
+  "activity": [
+    {
+      "id": "act-1",
+      "timestamp": "2026-12-31T02:59:34.261Z",
+      "actor": "Tariq Al-Mansoor",
+      "category": "gap",
+      "message": "Flagged critical $115k funding gap on Amman Urban Cooling Retrofit ahead of summer heat peak.",
+      "projectId": "proj-jordan-housing"
+    },
+    {
+      "id": "act-2",
+      "timestamp": "2026-12-30T18:59:34.261Z",
+      "actor": "Fieldbridge Matching Engine",
+      "category": "match",
+      "message": "Recommended Helios & AquaPure (95% composite fit) for Turkana ultrafiltration modules.",
+      "projectId": "proj-turkana-water"
+    },
+    {
+      "id": "act-3",
+      "timestamp": "2026-12-30T11:59:34.261Z",
+      "actor": "Dr. Mateo Quispe",
+      "category": "match",
+      "message": "Approved Elena Morales for Andean Telemedicine FHIR interoperability audit.",
+      "projectId": "proj-andean-health"
+    },
+    {
+      "id": "act-4",
+      "timestamp": "2026-12-24T06:59:34.261Z",
+      "actor": "Network Coordinator",
+      "category": "allocation",
+      "message": "Committed allocation batch ($118k + 140 expert hours) across 3 ongoing SDG initiatives."
+    }
+  ],
+  "monthlySeries": [
+    {
+      "month": "Jul",
+      "fundingCoveragePct": 48,
+      "gapClosurePct": 31,
+      "allocatedUsdK": 210,
+      "beneficiariesK": 21.4
+    },
+    {
+      "month": "Aug",
+      "fundingCoveragePct": 53,
+      "gapClosurePct": 38,
+      "allocatedUsdK": 295,
+      "beneficiariesK": 25.8
+    },
+    {
+      "month": "Sep",
+      "fundingCoveragePct": 57,
+      "gapClosurePct": 44,
+      "allocatedUsdK": 368,
+      "beneficiariesK": 30.1
+    },
+    {
+      "month": "Oct",
+      "fundingCoveragePct": 61,
+      "gapClosurePct": 49,
+      "allocatedUsdK": 445,
+      "beneficiariesK": 34
+    },
+    {
+      "month": "Nov",
+      "fundingCoveragePct": 65,
+      "gapClosurePct": 54,
+      "allocatedUsdK": 532,
+      "beneficiariesK": 37.2
+    },
+    {
+      "month": "Dec",
+      "fundingCoveragePct": 68,
+      "gapClosurePct": 58,
+      "allocatedUsdK": 612,
+      "beneficiariesK": 39.5
+    }
+  ],
+  "lastBrief": null,
+  "transactions": [
+    {
+      "id": "tx-seed-1",
+      "reference": "PO-2026-412",
+      "type": "buy",
+      "status": "completed",
+      "title": "Solar UF-400 Membrane Skid Procurement (2 units)",
+      "projectId": "proj-turkana-water",
+      "projectTitle": "Turkana Solar Water Filtration Network",
+      "counterparty": "AquaPure Humanitarian Logistics",
+      "category": "equipment",
+      "quantityLabel": "2 UF skids",
+      "amountUsd": 62000,
+      "date": "2026-12-08",
+      "notes": "Cleared Nairobi customs hub ahead of commissioning schedule.",
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "tx-seed-2",
+      "reference": "SO-2026-188",
+      "type": "sell",
+      "status": "completed",
+      "title": "Regional Co-Op Water Kiosk Hardware Allocation Sale",
+      "projectId": "proj-turkana-water",
+      "projectTitle": "Turkana Solar Water Filtration Network",
+      "counterparty": "Rift Valley County WASH Board",
+      "category": "equipment",
+      "quantityLabel": "1 kiosk package",
+      "amountUsd": 48500,
+      "date": "2026-12-12",
+      "notes": "Subsidized municipal transfer recovering core equipment capital.",
+      "createdAt": "2026-12-14T04:59:34.261Z"
+    },
+    {
+      "id": "tx-seed-3",
+      "reference": "PO-2026-419",
+      "type": "buy",
+      "status": "completed",
+      "title": "LiFePO4 Modular Battery Racks & Hybrid Inverters",
+      "projectId": "proj-annapurna-grid",
+      "projectTitle": "Annapurna Foothills Community Microgrid",
+      "counterparty": "SolGrid Hardware Cooperative",
+      "category": "equipment",
+      "quantityLabel": "180 kWh pack",
+      "amountUsd": 74000,
+      "date": "2026-12-16",
+      "notes": "Thermal enclosures verified for high-altitude cold-chain clinics.",
+      "createdAt": "2026-12-17T22:59:34.261Z"
+    },
+    {
+      "id": "tx-seed-4",
+      "reference": "SO-2026-194",
+      "type": "sell",
+      "status": "completed",
+      "title": "Surplus Microgrid Metering Credit Settlement",
+      "projectId": "proj-annapurna-grid",
+      "projectTitle": "Annapurna Foothills Community Microgrid",
+      "counterparty": "Gandaki Rural Power Trust",
+      "category": "funding",
+      "quantityLabel": "9 village meters",
+      "amountUsd": 56000,
+      "date": "2026-12-19",
+      "notes": "Community co-financing credit collected post installation.",
+      "createdAt": "2026-12-20T10:59:34.261Z"
+    },
+    {
+      "id": "tx-seed-5",
+      "reference": "PO-2026-425",
+      "type": "buy",
+      "status": "pending",
+      "title": "Monsoon-Rated Highland Airlift Freight Booking",
+      "projectId": "proj-annapurna-grid",
+      "projectTitle": "Annapurna Foothills Community Microgrid",
+      "counterparty": "Meridian Highland Logistics",
+      "category": "logistics",
+      "quantityLabel": "6 freight legs",
+      "amountUsd": 47000,
+      "date": "2026-12-24",
+      "notes": "Awaiting coordinator confirmation prior to dispatch window.",
+      "createdAt": "2026-12-25T20:59:34.261Z"
+    },
+    {
+      "id": "tx-seed-6",
+      "reference": "PO-2026-431",
+      "type": "buy",
+      "status": "completed",
+      "title": "Handheld Ultrasound Diagnostic Kits (4 units)",
+      "projectId": "proj-andean-health",
+      "projectTitle": "Andean Mobile Telemedicine Network",
+      "counterparty": "MedBridge Portable Diagnostics",
+      "category": "equipment",
+      "quantityLabel": "4 portable probes",
+      "amountUsd": 45000,
+      "date": "2026-12-26",
+      "notes": "Assigned to Cusco highland maternal outreach routes.",
+      "createdAt": "2026-12-27T10:59:34.261Z"
+    },
+    {
+      "id": "tx-seed-7",
+      "reference": "SO-2026-201",
+      "type": "sell",
+      "status": "completed",
+      "title": "Dry-Season Cooperative Irrigation Kit Distribution",
+      "projectId": "proj-sahel-ag",
+      "projectTitle": "Sahel Precision Drip Irrigation Cooperative",
+      "counterparty": "Thiès Women Farmers Union",
+      "category": "equipment",
+      "quantityLabel": "140 drip kits",
+      "amountUsd": 61500,
+      "date": "2026-12-28",
+      "notes": "Cost-recovery distribution backed by Verbena Foundation subsidy.",
+      "createdAt": "2026-12-29T06:59:34.261Z"
+    },
+    {
+      "id": "tx-seed-8",
+      "reference": "SO-2026-206",
+      "type": "sell",
+      "status": "pending",
+      "title": "Refurbished STEM Classroom Tablet Batch Transfer",
+      "projectId": "proj-mekong-edu",
+      "projectTitle": "Mekong Delta Offline STEM Learning Hubs",
+      "counterparty": "Can Tho District Education Office",
+      "category": "equipment",
+      "quantityLabel": "220 IP65 tablets",
+      "amountUsd": 39000,
+      "date": "2026-12-29",
+      "notes": "Preloaded offline curriculum verified; awaiting release sign-off.",
+      "createdAt": "2026-12-30T08:59:34.261Z"
+    },
+    {
+      "id": "tx-seed-9",
+      "reference": "PO-2026-438",
+      "type": "buy",
+      "status": "flagged",
+      "title": "Reflective Cool-Roof Coating Bulk Order (Phase 1)",
+      "projectId": "proj-jordan-housing",
+      "projectTitle": "Amman Urban Cooling & Refugee Shelter Retrofit",
+      "counterparty": "Levant Building Supplies Co.",
+      "category": "logistics",
+      "quantityLabel": "150 shelter roofs",
+      "amountUsd": 64000,
+      "date": "2026-12-30",
+      "notes": "Flagged automatically because cumulative buying crossed the 80% warning band.",
+      "createdAt": "2026-12-30T22:59:34.261Z"
+    }
+  ],
+  "tradeLimits": {
+    "buyingLimitUsd": 350000,
+    "sellingLimitUsd": 290000,
+    "warningThresholdPct": 80,
+    "cycleLabel": "Q4 2026 Cycle",
+    "categoryBuyingLimits": {
+      "equipment": 195000,
+      "funding": 95000,
+      "logistics": 75000,
+      "expertise": 55000
+    },
+    "categorySellingLimits": {
+      "equipment": 165000,
+      "funding": 90000,
+      "logistics": 65000,
+      "expertise": 50000
+    },
+    "updatedAt": "2026-12-30T06:59:34.261Z"
+  },
+  "resourceCategories": [
+    {
+      "id": "funding",
+      "name": "Funding",
+      "shortName": "Funding",
+      "description": "Grant pools, catalytic capital tranches, and co-financing awards denominated in USD.",
+      "defaultUnit": "USD"
+    },
+    {
+      "id": "equipment",
+      "name": "Equipment",
+      "shortName": "Equipment",
+      "description": "Field-ready hardware, diagnostic kits, clean water systems, solar storage, and learning devices.",
+      "defaultUnit": "units"
+    },
+    {
+      "id": "expertise",
+      "name": "Technical Expertise",
+      "shortName": "Expertise",
+      "description": "Specialist engineering, agronomy, health informatics, and field commissioning hours.",
+      "defaultUnit": "hours"
+    },
+    {
+      "id": "logistics",
+      "name": "Logistics",
+      "shortName": "Logistics",
+      "description": "Last-mile freight, mountain airlift capacity, cold-chain transport, and customs-cleared corridors.",
+      "defaultUnit": "tons"
+    }
+  ],
+  "resourceListings": [
+    {
+      "id": "res-fund-pacific-water",
+      "code": "RM-F-101",
+      "partnerId": "part-david-takahashi",
+      "categoryId": "funding",
+      "title": "Clean Water & Climate Resilience Grant Pool",
+      "description": "Rapid-disbursement philanthropic grant capital supporting solar water infrastructure, dry-season irrigation, and urban heat mitigation for vetted NGOs.",
+      "sdgGoals": [
+        6,
+        2,
+        11,
+        13
+      ],
+      "region": "Global",
+      "country": "East Africa / Southeast Asia / MENA",
+      "status": "active",
+      "estimatedUnitValueUsd": 1,
+      "fundingDetails": {
+        "totalAmountUsd": 180000,
+        "minContributionUsd": 20000,
+        "maxContributionUsd": 90000,
+        "geographicRestrictions": "Priority for East Africa, Southeast Asia, and MENA; open globally for WASH pilots.",
+        "fundingConditions": "Quarterly milestone report and independent water/impact verification within 120 days of disbursement."
+      },
+      "publishedAt": "2026-12-21T06:59:34.261Z",
+      "createdAt": "2026-12-20T10:59:34.261Z",
+      "updatedAt": "2026-12-30T12:59:34.261Z"
+    },
+    {
+      "id": "res-fund-verbena-ag",
+      "code": "RM-F-102",
+      "partnerId": "part-verbena-foundation",
+      "categoryId": "funding",
+      "title": "Women-Led Dryland Agriculture Tranche",
+      "description": "Catalytic funding dedicated to smallholder women cooperatives installing climate-adaptive drip irrigation, soil telemetry, and local seed resilience programs.",
+      "sdgGoals": [
+        2,
+        5,
+        13
+      ],
+      "region": "West Africa",
+      "country": "Senegal / Ghana / MENA",
+      "status": "active",
+      "estimatedUnitValueUsd": 1,
+      "fundingDetails": {
+        "totalAmountUsd": 150000,
+        "minContributionUsd": 15000,
+        "maxContributionUsd": 100000,
+        "geographicRestrictions": "West Africa and MENA only.",
+        "fundingConditions": "Minimum 60% women cooperative ownership and seasonal harvest yield disclosure."
+      },
+      "publishedAt": "2026-12-18T18:59:34.261Z",
+      "createdAt": "2026-12-18T08:59:34.261Z",
+      "updatedAt": "2026-12-30T00:59:34.261Z"
+    },
+    {
+      "id": "res-fund-sea-edu",
+      "code": "RM-F-103",
+      "partnerId": "part-horizon-edu-fund",
+      "categoryId": "funding",
+      "title": "Rural STEM Teacher Fellowship Fund",
+      "description": "Multi-month stipend pool underwriting teacher coaching, localized curriculum deployment, and flood-resilient classroom operations across coastal Southeast Asia.",
+      "sdgGoals": [
+        4,
+        5,
+        10
+      ],
+      "region": "Southeast Asia",
+      "country": "Vietnam / Malaysia",
+      "status": "active",
+      "estimatedUnitValueUsd": 1,
+      "fundingDetails": {
+        "totalAmountUsd": 90000,
+        "minContributionUsd": 10000,
+        "maxContributionUsd": 45000,
+        "geographicRestrictions": "Mekong Basin and maritime Southeast Asia.",
+        "fundingConditions": "Signed school district partnership agreement and cohort retention tracking."
+      },
+      "publishedAt": "2026-12-16T06:59:34.261Z",
+      "createdAt": "2026-12-15T10:59:34.261Z",
+      "updatedAt": "2026-12-30T10:59:34.261Z"
+    },
+    {
+      "id": "res-eq-aquapure-uf",
+      "code": "RM-E-201",
+      "partnerId": "part-aquapure-supply",
+      "categoryId": "equipment",
+      "title": "Solar UF-400 Ultrafiltration Membrane Skids",
+      "description": "Pre-assembled industrial ultrafiltration skids designed for off-grid borehole kiosks with MPPT solar controller compatibility and rapid flange installation.",
+      "sdgGoals": [
+        6,
+        7
+      ],
+      "region": "East Africa",
+      "country": "Kenya (Nairobi Hub)",
+      "status": "active",
+      "estimatedUnitValueUsd": 19500,
+      "equipmentDetails": {
+        "equipmentName": "Solar UF-400 Membrane Skid",
+        "totalQuantity": 6,
+        "unitType": "skids",
+        "condition": "new",
+        "location": "Nairobi Regional Warehouse, Kenya",
+        "deliveryAvailable": true
+      },
+      "publishedAt": "2026-12-23T08:59:34.261Z",
+      "createdAt": "2026-12-22T22:59:34.261Z",
+      "updatedAt": "2026-12-30T18:59:34.261Z"
+    },
+    {
+      "id": "res-eq-solgrid-battery",
+      "code": "RM-E-202",
+      "partnerId": "part-nordic-solar",
+      "categoryId": "equipment",
+      "title": "LiFePO4 40 kWh Thermal Battery Modules",
+      "description": "Insulated high-altitude lithium iron phosphate storage racks rated for cold-chain vaccine clinics and rural microgrid night loads down to -15°C.",
+      "sdgGoals": [
+        7,
+        13,
+        3
+      ],
+      "region": "South Asia",
+      "country": "India / Nepal Hub",
+      "status": "active",
+      "estimatedUnitValueUsd": 11500,
+      "equipmentDetails": {
+        "equipmentName": "LiFePO4 40 kWh Modular Rack",
+        "totalQuantity": 8,
+        "unitType": "modules",
+        "condition": "new",
+        "location": "New Delhi Bonded Depot, India",
+        "deliveryAvailable": true
+      },
+      "publishedAt": "2026-12-22T02:59:34.261Z",
+      "createdAt": "2026-12-21T06:59:34.261Z",
+      "updatedAt": "2026-12-30T06:59:34.261Z"
+    },
+    {
+      "id": "res-eq-medbridge-us",
+      "code": "RM-E-203",
+      "partnerId": "part-medbridge-devices",
+      "categoryId": "equipment",
+      "title": "Ruggedized Handheld Ultrasound Kits",
+      "description": "Field-tested portable obstetric ultrasound probes with waterproof carrying cases, spare battery packs, and offline tablet imaging connectors.",
+      "sdgGoals": [
+        3,
+        5,
+        10
+      ],
+      "region": "Latin America",
+      "country": "Colombia / Peru Hub",
+      "status": "active",
+      "estimatedUnitValueUsd": 7500,
+      "equipmentDetails": {
+        "equipmentName": "Point-of-Care Ultrasound Probe Kit",
+        "totalQuantity": 9,
+        "unitType": "kits",
+        "condition": "refurbished",
+        "location": "Bogotá Medical Supply Hub, Colombia",
+        "deliveryAvailable": true
+      },
+      "publishedAt": "2026-12-25T10:59:34.261Z",
+      "createdAt": "2026-12-24T19:59:34.261Z",
+      "updatedAt": "2026-12-30T20:59:34.261Z"
+    },
+    {
+      "id": "res-eq-edtech-tablets",
+      "code": "RM-E-204",
+      "partnerId": "part-pacific-edtech",
+      "categoryId": "equipment",
+      "title": "IP65 Offline STEM Student Tablets",
+      "description": "Moisture-sealed classroom tablets preloaded with bilingual math, science, and literacy curricula capable of syncing via local Raspberry Pi hub servers.",
+      "sdgGoals": [
+        4,
+        9,
+        10
+      ],
+      "region": "Southeast Asia",
+      "country": "Vietnam (Ho Chi Minh Hub)",
+      "status": "active",
+      "estimatedUnitValueUsd": 175,
+      "equipmentDetails": {
+        "equipmentName": "IP65 Rugged Classroom Tablet (10\")",
+        "totalQuantity": 450,
+        "unitType": "tablets",
+        "condition": "refurbished",
+        "location": "Ho Chi Minh City Depot, Vietnam",
+        "deliveryAvailable": true
+      },
+      "publishedAt": "2026-12-19T19:59:34.261Z",
+      "createdAt": "2026-12-19T04:59:34.261Z",
+      "updatedAt": "2026-12-30T14:59:34.261Z"
+    },
+    {
+      "id": "res-exp-sarah-hydro",
+      "code": "RM-X-301",
+      "partnerId": "part-sarah-jenkins",
+      "categoryId": "expertise",
+      "title": "Off-Grid Water Filtration & SCADA Commissioning",
+      "description": "End-to-end commissioning reviews, pressure-sensor calibration, hydraulic load validation, and local technician certification for solar water kiosks.",
+      "sdgGoals": [
+        6,
+        3,
+        7
+      ],
+      "region": "East Africa",
+      "country": "Kenya / East Africa",
+      "status": "active",
+      "estimatedUnitValueUsd": 210,
+      "expertiseDetails": {
+        "specialization": "Hydro-Mechanical Engineering & SCADA Telemetry",
+        "totalHours": 220,
+        "engagementModel": "hourly",
+        "experienceSummary": "14 completed WASH projects across Kenya and Uganda; P.E. licensed with remote telemetry expertise.",
+        "workMode": "hybrid",
+        "geographicCoverage": "East Africa on-site; Global remote reviews"
+      },
+      "publishedAt": "2026-12-23T18:59:34.261Z",
+      "createdAt": "2026-12-22T22:59:34.261Z",
+      "updatedAt": "2026-12-30T16:59:34.261Z"
+    },
+    {
+      "id": "res-exp-kofi-ag",
+      "code": "RM-X-302",
+      "partnerId": "part-dr-kofi-mensah",
+      "categoryId": "expertise",
+      "title": "IoT Soil Moisture & LoRaWAN Agronomy Advisory",
+      "description": "Sensor gateway architecture, loam calibration, and SMS farmer alert deployment for smallholder drip irrigation cooperatives.",
+      "sdgGoals": [
+        2,
+        13,
+        9
+      ],
+      "region": "West Africa",
+      "country": "Ghana / Senegal",
+      "status": "active",
+      "estimatedUnitValueUsd": 190,
+      "expertiseDetails": {
+        "specialization": "Precision Agronomy & LoRaWAN IoT Networks",
+        "totalHours": 160,
+        "engagementModel": "total",
+        "experienceSummary": "11 regional farm telemetry deployments reducing irrigation draw by up to 31% across dryland pilots.",
+        "workMode": "hybrid",
+        "geographicCoverage": "West Africa on-site; Sub-Saharan Africa remote"
+      },
+      "publishedAt": "2026-12-22T12:59:34.261Z",
+      "createdAt": "2026-12-21T21:59:34.261Z",
+      "updatedAt": "2026-12-30T02:59:34.261Z"
+    },
+    {
+      "id": "res-exp-elena-fhir",
+      "code": "RM-X-303",
+      "partnerId": "part-elena-morales",
+      "categoryId": "expertise",
+      "title": "HL7 FHIR Interoperability & Offline Sync Audit",
+      "description": "Security and data-sync architecture reviews enabling mobile clinic tablet registries to synchronize reliably over intermittent satellite backhaul.",
+      "sdgGoals": [
+        3,
+        9,
+        10
+      ],
+      "region": "Latin America",
+      "country": "Peru / Chile (Remote)",
+      "status": "active",
+      "estimatedUnitValueUsd": 225,
+      "expertiseDetails": {
+        "specialization": "Clinical Health Informatics & HL7 FHIR APIs",
+        "totalHours": 140,
+        "engagementModel": "hourly",
+        "experienceSummary": "13 completed health IT audits including Cusco Maternal Registry Sync across 3 mobile clinic routes.",
+        "workMode": "remote",
+        "geographicCoverage": "Latin America & Global (Spanish / English)"
+      },
+      "publishedAt": "2026-12-26T01:59:34.261Z",
+      "createdAt": "2026-12-25T10:59:34.261Z",
+      "updatedAt": "2026-12-30T22:59:34.261Z"
+    },
+    {
+      "id": "res-exp-omar-cooling",
+      "code": "RM-X-304",
+      "partnerId": "part-omar-haddad",
+      "categoryId": "expertise",
+      "title": "Passive Cooling & Structural Roof Load Audits",
+      "description": "Structural load verification for rooftop rainwater cisterns, cool-roof reflective specification, and passive ventilation retrofit sign-offs.",
+      "sdgGoals": [
+        11,
+        13,
+        6
+      ],
+      "region": "MENA",
+      "country": "Jordan",
+      "status": "paused",
+      "estimatedUnitValueUsd": 215,
+      "expertiseDetails": {
+        "specialization": "Structural Thermal Engineering & Urban Resilience",
+        "totalHours": 110,
+        "engagementModel": "total",
+        "experienceSummary": "Certified 88 rooftop cisterns and heat-island retrofits across Amman and Irbid.",
+        "workMode": "onsite",
+        "geographicCoverage": "Jordan & Levant region"
+      },
+      "publishedAt": "2026-12-17T22:59:34.261Z",
+      "createdAt": "2026-12-17T02:59:34.261Z",
+      "updatedAt": "2026-12-29T14:59:34.261Z"
+    },
+    {
+      "id": "res-log-meridian-highland",
+      "code": "RM-L-401",
+      "partnerId": "part-atlas-freight",
+      "categoryId": "logistics",
+      "title": "Highland All-Terrain Convoy & Airlift Capacity",
+      "description": "Monsoon-rated cargo transit combining 4x4 utility trucks, helicopter sling crates, and bonded staging hubs for remote Himalayan clinics and microgrids.",
+      "sdgGoals": [
+        9,
+        7,
+        3,
+        17
+      ],
+      "region": "South Asia",
+      "country": "Nepal / Northern India",
+      "status": "active",
+      "estimatedUnitValueUsd": 2600,
+      "logisticsDetails": {
+        "transportType": "All-Terrain 4x4 Convoy & Helicopter Airlift",
+        "capacityLabel": "4.5 tons per dispatch · 18 tons total window",
+        "maxShipmentCapacity": 18,
+        "maxShipmentUnit": "tons",
+        "routes": "Kathmandu → Pokhara → Annapurna Foothills Corridor",
+        "serviceRegions": [
+          "South Asia",
+          "Nepal"
+        ],
+        "availableFrom": "2026-12-20",
+        "availableUntil": "2027-04-30"
+      },
+      "publishedAt": "2026-12-26T16:59:34.261Z",
+      "createdAt": "2026-12-26T01:59:34.261Z",
+      "updatedAt": "2026-12-31T00:59:34.261Z"
+    },
+    {
+      "id": "res-log-aquapure-corridor",
+      "code": "RM-L-402",
+      "partnerId": "part-aquapure-supply",
+      "categoryId": "logistics",
+      "title": "East Africa Customs-Cleared Container Freight",
+      "description": "Dedicated bonded flatbed and cold-chain container corridor handling humanitarian water, solar, and medical shipments from Mombasa port to northern counties.",
+      "sdgGoals": [
+        6,
+        7,
+        9
+      ],
+      "region": "East Africa",
+      "country": "Kenya / Uganda",
+      "status": "active",
+      "estimatedUnitValueUsd": 1200,
+      "logisticsDetails": {
+        "transportType": "Bonded Flatbed & Refrigerated Container Truck",
+        "capacityLabel": "40 tons monthly corridor allocation",
+        "maxShipmentCapacity": 40,
+        "maxShipmentUnit": "tons",
+        "routes": "Mombasa Port → Nairobi Hub → Lodwar / Turkana",
+        "serviceRegions": [
+          "East Africa",
+          "Kenya",
+          "Uganda"
+        ],
+        "availableFrom": "2027-01-01",
+        "availableUntil": "2027-06-30"
+      },
+      "publishedAt": "2026-12-24T14:59:34.261Z",
+      "createdAt": "2026-12-23T23:59:34.261Z",
+      "updatedAt": "2026-12-30T16:59:34.261Z"
+    }
+  ],
+  "resourceAvailability": [
+    {
+      "id": "avail-res-fund-pacific-water",
+      "listingId": "res-fund-pacific-water",
+      "totalCapacity": 180000,
+      "allocatedCapacity": 0,
+      "remainingCapacity": 180000,
+      "unit": "USD",
+      "status": "available",
+      "pendingRequestCount": 0,
+      "updatedAt": "2026-12-30T12:59:34.261Z"
+    },
+    {
+      "id": "avail-res-fund-verbena-ag",
+      "listingId": "res-fund-verbena-ag",
+      "totalCapacity": 150000,
+      "allocatedCapacity": 60000,
+      "remainingCapacity": 90000,
+      "unit": "USD",
+      "status": "available",
+      "pendingRequestCount": 0,
+      "updatedAt": "2026-12-30T00:59:34.261Z"
+    },
+    {
+      "id": "avail-res-fund-sea-edu",
+      "listingId": "res-fund-sea-edu",
+      "totalCapacity": 90000,
+      "allocatedCapacity": 68000,
+      "remainingCapacity": 22000,
+      "unit": "USD",
+      "status": "limited",
+      "pendingRequestCount": 0,
+      "updatedAt": "2026-12-30T10:59:34.261Z"
+    },
+    {
+      "id": "avail-res-eq-aquapure-uf",
+      "listingId": "res-eq-aquapure-uf",
+      "totalCapacity": 6,
+      "allocatedCapacity": 0,
+      "remainingCapacity": 6,
+      "unit": "skids",
+      "status": "available",
+      "pendingRequestCount": 1,
+      "updatedAt": "2026-12-30T18:59:34.261Z"
+    },
+    {
+      "id": "avail-res-eq-solgrid-battery",
+      "listingId": "res-eq-solgrid-battery",
+      "totalCapacity": 8,
+      "allocatedCapacity": 0,
+      "remainingCapacity": 8,
+      "unit": "modules",
+      "status": "available",
+      "pendingRequestCount": 0,
+      "updatedAt": "2026-12-30T06:59:34.261Z"
+    },
+    {
+      "id": "avail-res-eq-medbridge-us",
+      "listingId": "res-eq-medbridge-us",
+      "totalCapacity": 9,
+      "allocatedCapacity": 0,
+      "remainingCapacity": 9,
+      "unit": "kits",
+      "status": "available",
+      "pendingRequestCount": 0,
+      "updatedAt": "2026-12-30T20:59:34.261Z"
+    },
+    {
+      "id": "avail-res-eq-edtech-tablets",
+      "listingId": "res-eq-edtech-tablets",
+      "totalCapacity": 450,
+      "allocatedCapacity": 130,
+      "remainingCapacity": 320,
+      "unit": "tablets",
+      "status": "available",
+      "pendingRequestCount": 0,
+      "updatedAt": "2026-12-30T14:59:34.261Z"
+    },
+    {
+      "id": "avail-res-exp-sarah-hydro",
+      "listingId": "res-exp-sarah-hydro",
+      "totalCapacity": 220,
+      "allocatedCapacity": 0,
+      "remainingCapacity": 220,
+      "unit": "hours",
+      "status": "available",
+      "pendingRequestCount": 0,
+      "updatedAt": "2026-12-30T16:59:34.261Z"
+    },
+    {
+      "id": "avail-res-exp-kofi-ag",
+      "listingId": "res-exp-kofi-ag",
+      "totalCapacity": 160,
+      "allocatedCapacity": 0,
+      "remainingCapacity": 160,
+      "unit": "hours",
+      "status": "available",
+      "pendingRequestCount": 0,
+      "updatedAt": "2026-12-30T02:59:34.261Z"
+    },
+    {
+      "id": "avail-res-exp-elena-fhir",
+      "listingId": "res-exp-elena-fhir",
+      "totalCapacity": 140,
+      "allocatedCapacity": 0,
+      "remainingCapacity": 140,
+      "unit": "hours",
+      "status": "available",
+      "pendingRequestCount": 0,
+      "updatedAt": "2026-12-30T22:59:34.261Z"
+    },
+    {
+      "id": "avail-res-exp-omar-cooling",
+      "listingId": "res-exp-omar-cooling",
+      "totalCapacity": 110,
+      "allocatedCapacity": 0,
+      "remainingCapacity": 110,
+      "unit": "hours",
+      "status": "unavailable",
+      "pendingRequestCount": 0,
+      "updatedAt": "2026-12-29T14:59:34.261Z"
+    },
+    {
+      "id": "avail-res-log-meridian-highland",
+      "listingId": "res-log-meridian-highland",
+      "totalCapacity": 18,
+      "allocatedCapacity": 0,
+      "remainingCapacity": 18,
+      "unit": "tons",
+      "status": "available",
+      "pendingRequestCount": 1,
+      "updatedAt": "2026-12-31T00:59:34.261Z"
+    },
+    {
+      "id": "avail-res-log-aquapure-corridor",
+      "listingId": "res-log-aquapure-corridor",
+      "totalCapacity": 40,
+      "allocatedCapacity": 0,
+      "remainingCapacity": 40,
+      "unit": "tons",
+      "status": "available",
+      "pendingRequestCount": 0,
+      "updatedAt": "2026-12-30T16:59:34.261Z"
+    }
+  ],
+  "resourceRequests": [
+    {
+      "id": "req-seed-1",
+      "reference": "MR-2026-001",
+      "listingId": "res-eq-aquapure-uf",
+      "providerPartnerId": "part-aquapure-supply",
+      "requesterAccountId": "acct-ngo-riftvalley",
+      "ngoName": "Rift Valley Water Commons",
+      "requesterName": "Amina Odhiambo",
+      "projectId": "proj-turkana-water",
+      "gapId": "gap-turkana-1",
+      "requestedAmount": 4,
+      "unit": "skids",
+      "estimatedValueUsd": 78000,
+      "expectedDeliveryDate": "2027-01-18",
+      "intendedUse": "Complete ultrafiltration commissioning across Turkana Sites 3–6 foundation pads.",
+      "status": "pending",
+      "providerNote": "",
+      "createdAt": "2026-12-30T04:59:34.261Z",
+      "updatedAt": "2026-12-30T04:59:34.261Z"
+    },
+    {
+      "id": "req-seed-2",
+      "reference": "MR-2026-002",
+      "listingId": "res-log-meridian-highland",
+      "providerPartnerId": "part-atlas-freight",
+      "requesterAccountId": "acct-ngo-himalaya",
+      "ngoName": "Himalaya Resilient Energy",
+      "requesterName": "Prakash Gurung",
+      "projectId": "proj-annapurna-grid",
+      "gapId": "gap-anna-2",
+      "requestedAmount": 8,
+      "unit": "tons",
+      "estimatedValueUsd": 20800,
+      "expectedDeliveryDate": "2027-01-25",
+      "intendedUse": "Transport insulated LiFePO4 battery packs and hybrid inverters across monsoon-damaged feeder routes.",
+      "status": "pending",
+      "providerNote": "",
+      "createdAt": "2026-12-30T12:59:34.261Z",
+      "updatedAt": "2026-12-30T12:59:34.261Z"
+    },
+    {
+      "id": "req-seed-3",
+      "reference": "MR-2026-003",
+      "listingId": "res-fund-verbena-ag",
+      "providerPartnerId": "part-verbena-foundation",
+      "requesterAccountId": "acct-ngo-dryland",
+      "ngoName": "Dryland Harvest Alliance",
+      "requesterName": "Fatou Ndiaye",
+      "projectId": "proj-sahel-ag",
+      "gapId": "gap-sahel-1",
+      "requestedAmount": 60000,
+      "unit": "USD",
+      "estimatedValueUsd": 60000,
+      "expectedDeliveryDate": "2027-01-15",
+      "intendedUse": "Phase 2 dry-season drip mainline piping for 180 women-owned cooperative farm plots.",
+      "status": "approved",
+      "providerNote": "Approved first tranche pending cooperative land confirmation.",
+      "createdAt": "2026-12-27T12:59:34.261Z",
+      "updatedAt": "2026-12-30T00:59:34.261Z"
+    }
+  ],
+  "collaborations": [
+    {
+      "id": "collab-seed-turkana",
+      "code": "COL-2026-001",
+      "title": "Turkana Kiosk Completion Coalition",
+      "projectId": "proj-turkana-water",
+      "projectTitle": "Turkana Solar Water Filtration Network",
+      "ngoName": "Rift Valley Water Commons",
+      "region": "East Africa",
+      "country": "Kenya",
+      "sourceGapId": "gap-turkana-1",
+      "sourceMatchId": "match-seed-1",
+      "problemDescription": "Sites 3–6 have completed foundation pads and local water committees, but lack ultrafiltration membrane skids, on-site commissioning sign-off, and trunk piping grant coverage.",
+      "requiredResources": "4x Solar UF-400 membrane skids, 160 hrs hydro-mechanical commissioning expertise, and $40,000 HDPE distribution piping grant.",
+      "targetOutcomes": "Commission all 4 remaining solar water kiosks serving 8,100 additional pastoral residents with verified WHO potable quality standards.",
+      "expectedCompletionDate": "2027-02-28",
+      "coordinatorAccountId": "acct-ngo-riftvalley",
+      "coordinatorName": "Amina Odhiambo",
+      "status": "in_progress",
+      "progressPct": 38,
+      "contributions": [
+        {
+          "id": "contrib-turkana-1",
+          "partnerId": "part-aquapure-supply",
+          "partnerName": "Helios & AquaPure Equipment Pool",
+          "partnerOrganization": "AquaPure Humanitarian Logistics",
+          "partnerRole": "provider",
+          "gapId": "gap-turkana-1",
+          "listingId": "res-eq-aquapure-uf",
+          "contributionType": "equipment",
+          "requestedLabel": "4 UF-400 membrane skids ($78,000)",
+          "amountUsd": 78000,
+          "hours": 0,
+          "quantity": 4,
+          "unit": "skids",
+          "expectedDeliveryDate": "2027-01-20",
+          "proposalMessage": "Requesting 4 pre-assembled Solar UF-400 skids from the Nairobi hub with flange kits for Sites 3–6 foundation pads.",
+          "status": "proposed",
+          "declineReason": "",
+          "disputeReason": "",
+          "counterProposal": null,
+          "revisionCount": 0,
+          "capacityReserved": false,
+          "reservedUsd": 0,
+          "reservedHours": 0,
+          "reservedListingQty": 0,
+          "sentAt": "2026-12-30T00:59:34.262Z",
+          "acceptedAt": null,
+          "approvedAt": null,
+          "committedAt": null,
+          "deliveredAt": null,
+          "verifiedAt": null,
+          "createdAt": "2026-12-29T18:59:34.262Z",
+          "updatedAt": "2026-12-30T00:59:34.262Z"
+        },
+        {
+          "id": "contrib-turkana-2",
+          "partnerId": "part-sarah-jenkins",
+          "partnerName": "Sarah Jenkins, P.E.",
+          "partnerOrganization": "BlueCurrent Hydro Engineering",
+          "partnerRole": "expert",
+          "gapId": "gap-turkana-2",
+          "listingId": "res-exp-sarah-hydro",
+          "contributionType": "expertise",
+          "requestedLabel": "120 commissioning & SCADA hours",
+          "amountUsd": 25200,
+          "hours": 120,
+          "quantity": 120,
+          "unit": "hours",
+          "expectedDeliveryDate": "2027-02-12",
+          "proposalMessage": "We need hybrid on-site pressure calibration and remote telemetry setup once the UF skids arrive in Turkana.",
+          "status": "accepted",
+          "declineReason": "",
+          "disputeReason": "",
+          "counterProposal": null,
+          "revisionCount": 0,
+          "capacityReserved": false,
+          "reservedUsd": 0,
+          "reservedHours": 0,
+          "reservedListingQty": 0,
+          "sentAt": "2026-12-29T12:59:34.262Z",
+          "acceptedAt": "2026-12-30T12:59:34.262Z",
+          "approvedAt": null,
+          "committedAt": null,
+          "deliveredAt": null,
+          "verifiedAt": null,
+          "createdAt": "2026-12-29T06:59:34.262Z",
+          "updatedAt": "2026-12-30T12:59:34.262Z"
+        },
+        {
+          "id": "contrib-turkana-3",
+          "partnerId": "part-david-takahashi",
+          "partnerName": "David Takahashi",
+          "partnerOrganization": "Pacific Horizon Impact Fund",
+          "partnerRole": "donor",
+          "gapId": "gap-turkana-3",
+          "listingId": "res-fund-pacific-water",
+          "contributionType": "funding",
+          "requestedLabel": "$40,000 HDPE piping grant",
+          "amountUsd": 40000,
+          "hours": 0,
+          "quantity": 40000,
+          "unit": "USD",
+          "expectedDeliveryDate": "2027-01-10",
+          "proposalMessage": "Co-financing request covering the 14% HDPE trunk line surcharge so Sites 5 and 6 remain on schedule.",
+          "status": "committed",
+          "declineReason": "",
+          "disputeReason": "",
+          "counterProposal": null,
+          "revisionCount": 0,
+          "capacityReserved": true,
+          "reservedUsd": 40000,
+          "reservedHours": 0,
+          "reservedListingQty": 40000,
+          "sentAt": "2026-12-27T06:59:34.262Z",
+          "acceptedAt": "2026-12-27T22:59:34.262Z",
+          "approvedAt": "2026-12-28T06:59:34.262Z",
+          "committedAt": "2026-12-28T18:59:34.262Z",
+          "deliveredAt": null,
+          "verifiedAt": null,
+          "createdAt": "2026-12-27T00:59:34.262Z",
+          "updatedAt": "2026-12-28T18:59:34.262Z"
+        }
+      ],
+      "milestones": [
+        {
+          "id": "cm-turkana-1",
+          "title": "HDPE Piping Procurement & Dispatch Manifest",
+          "description": "Execute regional piping purchase order using committed Pacific Horizon tranche and confirm Lodwar staging.",
+          "assignedPartnerId": "part-david-takahashi",
+          "assignedPartnerName": "David Takahashi",
+          "dueDate": "2027-01-12",
+          "status": "in_progress",
+          "progressPct": 60,
+          "partnerNote": "Wire transfer scheduled with Rift Valley Water Commons escrow account.",
+          "coordinatorReviewNote": "",
+          "evidenceIds": [
+            "ev-turkana-1"
+          ],
+          "createdAt": "2026-12-28T08:59:34.262Z",
+          "updatedAt": "2026-12-30T18:59:34.262Z"
+        },
+        {
+          "id": "cm-turkana-2",
+          "title": "SCADA Telemetry & Hydraulic Sign-Off Plan",
+          "description": "Deliver borehole flow-rate blueprint and local technician commissioning checklist prior to equipment arrival.",
+          "assignedPartnerId": "part-sarah-jenkins",
+          "assignedPartnerName": "Sarah Jenkins, P.E.",
+          "dueDate": "2027-01-28",
+          "status": "pending",
+          "progressPct": 20,
+          "partnerNote": "Reviewing existing Site 1–2 pressure logs before finalizing Site 3–6 checklist.",
+          "coordinatorReviewNote": "",
+          "evidenceIds": [],
+          "createdAt": "2026-12-29T14:59:34.262Z",
+          "updatedAt": "2026-12-30T14:59:34.262Z"
+        }
+      ],
+      "updates": [
+        {
+          "id": "cu-turkana-1",
+          "authorUserId": "acct-ngo-riftvalley",
+          "authorName": "Amina Odhiambo",
+          "authorRole": "ngo",
+          "message": "All four concrete kiosk pads passed curing checks. Ready to sequence UF skid delivery as soon as AquaPure confirms dispatch.",
+          "createdAt": "2026-12-30T16:59:34.262Z"
+        }
+      ],
+      "activity": [
+        {
+          "id": "ca-turkana-1",
+          "timestamp": "2026-12-27T00:59:34.262Z",
+          "actorUserId": "acct-ngo-riftvalley",
+          "actorName": "Amina Odhiambo",
+          "actorRole": "ngo",
+          "eventType": "collaboration_created",
+          "summary": "Initiated collaboration \"Turkana Kiosk Completion Coalition\" for Turkana Solar Water Filtration Network."
+        },
+        {
+          "id": "ca-turkana-2",
+          "timestamp": "2026-12-27T06:59:34.262Z",
+          "actorUserId": "acct-ngo-riftvalley",
+          "actorName": "Amina Odhiambo",
+          "actorRole": "ngo",
+          "eventType": "proposal_sent",
+          "summary": "Sent funding proposal ($40,000 HDPE piping grant) to David Takahashi.",
+          "contributionId": "contrib-turkana-3"
+        },
+        {
+          "id": "ca-turkana-3",
+          "timestamp": "2026-12-28T06:59:34.262Z",
+          "actorUserId": "acct-ngo-riftvalley",
+          "actorName": "Amina Odhiambo",
+          "actorRole": "ngo",
+          "eventType": "commitment_approved",
+          "summary": "Approved $40,000 funding commitment from David Takahashi and reserved partner capacity.",
+          "contributionId": "contrib-turkana-3"
+        },
+        {
+          "id": "ca-turkana-4",
+          "timestamp": "2026-12-28T18:59:34.262Z",
+          "actorUserId": "acct-part-david-takahashi",
+          "actorName": "David Takahashi",
+          "actorRole": "donor",
+          "eventType": "commitment_confirmed",
+          "summary": "Confirmed formal commitment of $40,000 HDPE piping grant.",
+          "contributionId": "contrib-turkana-3"
+        },
+        {
+          "id": "ca-turkana-5",
+          "timestamp": "2026-12-30T12:59:34.262Z",
+          "actorUserId": "acct-part-sarah-jenkins",
+          "actorName": "Sarah Jenkins, P.E.",
+          "actorRole": "expert",
+          "eventType": "proposal_accepted",
+          "summary": "Accepted proposal for 120 commissioning & SCADA hours.",
+          "contributionId": "contrib-turkana-2"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "ev-turkana-1",
+          "kind": "link",
+          "title": "Sites 3–6 Civil Pad Inspection Log",
+          "description": "Reference engineering verification URL for the cured foundation pads.",
+          "milestoneId": "cm-turkana-1",
+          "url": "https://example.org/turkana-pad-inspection-2026",
+          "uploadedByUserId": "acct-ngo-riftvalley",
+          "uploadedByName": "Amina Odhiambo",
+          "createdAt": "2026-12-30T10:59:34.262Z"
+        }
+      ],
+      "createdAt": "2026-12-27T00:59:34.262Z",
+      "updatedAt": "2026-12-30T18:59:34.262Z"
+    },
+    {
+      "id": "collab-seed-annapurna",
+      "code": "COL-2026-002",
+      "title": "Annapurna Cold-Chain Storage & Freight Coalition",
+      "projectId": "proj-annapurna-grid",
+      "projectTitle": "Annapurna Foothills Community Microgrid",
+      "ngoName": "Himalaya Resilient Energy",
+      "region": "South Asia",
+      "country": "Nepal",
+      "sourceGapId": "gap-anna-1",
+      "sourceListingId": "res-eq-solgrid-battery",
+      "problemDescription": "Three mountain health posts require insulated LiFePO4 battery enclosures and coordinated last-mile freight prior to winter vaccine restocking.",
+      "requiredResources": "6x LiFePO4 40 kWh battery modules and 8 tons of monsoon-rated highland convoy/airlift capacity.",
+      "targetOutcomes": "Maintain 99%+ clinic refrigeration uptime through winter sub-zero nights across 9 connected villages.",
+      "expectedCompletionDate": "2027-02-20",
+      "coordinatorAccountId": "acct-ngo-himalaya",
+      "coordinatorName": "Prakash Gurung",
+      "status": "proposed",
+      "progressPct": 10,
+      "contributions": [
+        {
+          "id": "contrib-anna-1",
+          "partnerId": "part-nordic-solar",
+          "partnerName": "SolGrid Hardware Cooperative",
+          "partnerOrganization": "Nordic Clean Power Trust",
+          "partnerRole": "provider",
+          "gapId": "gap-anna-1",
+          "listingId": "res-eq-solgrid-battery",
+          "contributionType": "equipment",
+          "requestedLabel": "6 LiFePO4 40 kWh modules ($69,000)",
+          "amountUsd": 69000,
+          "hours": 0,
+          "quantity": 6,
+          "unit": "modules",
+          "expectedDeliveryDate": "2027-01-22",
+          "proposalMessage": "Requesting 6 high-altitude thermal-insulated battery modules from the New Delhi bonded depot.",
+          "status": "proposed",
+          "declineReason": "",
+          "disputeReason": "",
+          "counterProposal": {
+            "amountUsd": 57500,
+            "hours": 0,
+            "quantity": 5,
+            "unit": "modules",
+            "expectedDeliveryDate": "2027-02-05",
+            "note": "We can immediately release 5 modules from Delhi stock on Feb 5; the 6th module is arriving on the next sea container.",
+            "proposedAt": "2026-12-30T22:59:34.262Z",
+            "proposedByUserId": "acct-part-nordic-solar",
+            "proposedByName": "SolGrid Hardware Cooperative"
+          },
+          "revisionCount": 0,
+          "capacityReserved": false,
+          "reservedUsd": 0,
+          "reservedHours": 0,
+          "reservedListingQty": 0,
+          "sentAt": "2026-12-30T02:59:34.262Z",
+          "acceptedAt": null,
+          "approvedAt": null,
+          "committedAt": null,
+          "deliveredAt": null,
+          "verifiedAt": null,
+          "createdAt": "2026-12-29T22:59:34.262Z",
+          "updatedAt": "2026-12-30T22:59:34.262Z"
+        },
+        {
+          "id": "contrib-anna-2",
+          "partnerId": "part-atlas-freight",
+          "partnerName": "Meridian Highland Logistics",
+          "partnerOrganization": "Meridian Field Freight",
+          "partnerRole": "provider",
+          "gapId": "gap-anna-2",
+          "listingId": "res-log-meridian-highland",
+          "contributionType": "logistics",
+          "requestedLabel": "8 tons highland convoy/airlift",
+          "amountUsd": 20800,
+          "hours": 0,
+          "quantity": 8,
+          "unit": "tons",
+          "expectedDeliveryDate": "2027-02-10",
+          "proposalMessage": "Coordinated transport leg from Pokhara staging hub to upper village clinic microgrids once battery modules clear customs.",
+          "status": "proposed",
+          "declineReason": "",
+          "disputeReason": "",
+          "counterProposal": null,
+          "revisionCount": 0,
+          "capacityReserved": false,
+          "reservedUsd": 0,
+          "reservedHours": 0,
+          "reservedListingQty": 0,
+          "sentAt": "2026-12-30T02:59:34.262Z",
+          "acceptedAt": null,
+          "approvedAt": null,
+          "committedAt": null,
+          "deliveredAt": null,
+          "verifiedAt": null,
+          "createdAt": "2026-12-29T22:59:34.262Z",
+          "updatedAt": "2026-12-30T02:59:34.262Z"
+        }
+      ],
+      "milestones": [
+        {
+          "id": "cm-anna-1",
+          "title": "Pokhara Bonded Staging Clearance",
+          "description": "Confirm customs manifest and cold-weather crate dimensions ahead of dispatch window.",
+          "assignedPartnerId": "part-atlas-freight",
+          "assignedPartnerName": "Meridian Highland Logistics",
+          "dueDate": "2027-01-30",
+          "status": "pending",
+          "progressPct": 0,
+          "partnerNote": "",
+          "coordinatorReviewNote": "",
+          "evidenceIds": [],
+          "createdAt": "2026-12-30T04:59:34.262Z",
+          "updatedAt": "2026-12-30T04:59:34.262Z"
+        }
+      ],
+      "updates": [],
+      "activity": [
+        {
+          "id": "ca-anna-1",
+          "timestamp": "2026-12-29T22:59:34.262Z",
+          "actorUserId": "acct-ngo-himalaya",
+          "actorName": "Prakash Gurung",
+          "actorRole": "ngo",
+          "eventType": "collaboration_created",
+          "summary": "Initiated coalition \"Annapurna Cold-Chain Storage & Freight Coalition\"."
+        },
+        {
+          "id": "ca-anna-2",
+          "timestamp": "2026-12-30T02:59:34.262Z",
+          "actorUserId": "acct-ngo-himalaya",
+          "actorName": "Prakash Gurung",
+          "actorRole": "ngo",
+          "eventType": "proposal_sent",
+          "summary": "Sent equipment and logistics proposals to SolGrid Hardware Cooperative and Meridian Highland Logistics."
+        },
+        {
+          "id": "ca-anna-3",
+          "timestamp": "2026-12-30T22:59:34.262Z",
+          "actorUserId": "acct-part-nordic-solar",
+          "actorName": "SolGrid Hardware Cooperative",
+          "actorRole": "provider",
+          "eventType": "counter_proposed",
+          "summary": "Suggested revised terms: 5 modules ($57,500) with delivery on 2027-02-05.",
+          "contributionId": "contrib-anna-1"
+        }
+      ],
+      "evidence": [],
+      "createdAt": "2026-12-29T22:59:34.262Z",
+      "updatedAt": "2026-12-30T22:59:34.262Z"
+    },
+    {
+      "id": "collab-seed-sahel",
+      "code": "COL-2026-003",
+      "title": "Sahel Dry-Season Drip Irrigation Coalition",
+      "projectId": "proj-sahel-ag",
+      "projectTitle": "Sahel Precision Drip Irrigation Cooperative",
+      "ngoName": "Dryland Harvest Alliance",
+      "region": "West Africa",
+      "country": "Senegal",
+      "sourceGapId": "gap-sahel-1",
+      "problemDescription": "Phase 2 covers 240 women-led smallholder plots that must receive working capital and calibrated soil moisture sensors ahead of peak dry-season planting.",
+      "requiredResources": "$60,000 working capital grant, 120 hrs LoRaWAN/agronomy telemetry setup, and auxiliary piping hardware.",
+      "targetOutcomes": "Connect all 420 mapped plots to solar drip irrigation and lift dry-season vegetable yields by 85% with automated SMS alerts.",
+      "expectedCompletionDate": "2027-03-31",
+      "coordinatorAccountId": "acct-ngo-dryland",
+      "coordinatorName": "Fatou Ndiaye",
+      "status": "approved",
+      "progressPct": 34,
+      "contributions": [
+        {
+          "id": "contrib-sahel-1",
+          "partnerId": "part-verbena-foundation",
+          "partnerName": "Verbena Climate & Equity Foundation",
+          "partnerOrganization": "Verbena Foundation",
+          "partnerRole": "donor",
+          "gapId": "gap-sahel-1",
+          "contributionType": "funding",
+          "requestedLabel": "$60,000 grant",
+          "amountUsd": 60000,
+          "hours": 0,
+          "quantity": 60000,
+          "unit": "USD",
+          "expectedDeliveryDate": "2027-01-18",
+          "proposalMessage": "First catalytic capital tranche funding Phase 2 drip mainline kits and cooperative plot preparation.",
+          "status": "approved",
+          "declineReason": "",
+          "disputeReason": "",
+          "counterProposal": null,
+          "revisionCount": 0,
+          "capacityReserved": true,
+          "reservedUsd": 60000,
+          "reservedHours": 0,
+          "reservedListingQty": 0,
+          "sentAt": "2026-12-26T06:59:34.262Z",
+          "acceptedAt": "2026-12-27T06:59:34.262Z",
+          "approvedAt": "2026-12-29T10:59:34.262Z",
+          "committedAt": null,
+          "deliveredAt": null,
+          "verifiedAt": null,
+          "createdAt": "2026-12-26T02:59:34.262Z",
+          "updatedAt": "2026-12-29T10:59:34.262Z"
+        },
+        {
+          "id": "contrib-sahel-2",
+          "partnerId": "part-dr-kofi-mensah",
+          "partnerName": "Dr. Kofi Mensah",
+          "partnerOrganization": "West Africa AgroData Lab",
+          "partnerRole": "expert",
+          "gapId": "gap-sahel-2",
+          "contributionType": "expertise",
+          "requestedLabel": "120 specialist hours",
+          "amountUsd": 19200,
+          "hours": 120,
+          "quantity": 120,
+          "unit": "hours",
+          "expectedDeliveryDate": "2027-02-22",
+          "proposalMessage": "Calibrate sandy loam soil moisture thresholds and configure French/Wolof SMS watering advisories across 420 plots.",
+          "status": "accepted",
+          "declineReason": "",
+          "disputeReason": "",
+          "counterProposal": null,
+          "revisionCount": 0,
+          "capacityReserved": false,
+          "reservedUsd": 0,
+          "reservedHours": 0,
+          "reservedListingQty": 0,
+          "sentAt": "2026-12-26T16:59:34.262Z",
+          "acceptedAt": "2026-12-29T02:59:34.262Z",
+          "approvedAt": null,
+          "committedAt": null,
+          "deliveredAt": null,
+          "verifiedAt": null,
+          "createdAt": "2026-12-26T08:59:34.262Z",
+          "updatedAt": "2026-12-29T02:59:34.262Z"
+        },
+        {
+          "id": "contrib-sahel-3",
+          "partnerId": "part-aquapure-supply",
+          "partnerName": "Helios & AquaPure Equipment Pool",
+          "partnerOrganization": "AquaPure Humanitarian Logistics",
+          "partnerRole": "provider",
+          "gapId": "gap-sahel-1",
+          "contributionType": "equipment",
+          "requestedLabel": "2,000 meters ($18,500)",
+          "amountUsd": 18500,
+          "hours": 0,
+          "quantity": 2000,
+          "unit": "meters",
+          "expectedDeliveryDate": "2027-01-25",
+          "proposalMessage": "Supplemental HDPE lateral pipe dispatch from Nairobi stock to accelerate Phase 2 manifold installation.",
+          "status": "declined",
+          "declineReason": "Cross-continental freight lead times from Nairobi exceed the January 25 deadline; recommend sourcing West Africa regional stock or moving date to March 10.",
+          "disputeReason": "",
+          "counterProposal": null,
+          "revisionCount": 0,
+          "capacityReserved": false,
+          "reservedUsd": 0,
+          "reservedHours": 0,
+          "reservedListingQty": 0,
+          "sentAt": "2026-12-26T14:59:34.262Z",
+          "acceptedAt": null,
+          "approvedAt": null,
+          "committedAt": null,
+          "deliveredAt": null,
+          "verifiedAt": null,
+          "createdAt": "2026-12-26T08:59:34.262Z",
+          "updatedAt": "2026-12-29T16:59:34.262Z"
+        }
+      ],
+      "milestones": [
+        {
+          "id": "cm-sahel-1",
+          "title": "Cooperative Plot Verification & Tranche Release",
+          "description": "Confirm land tenure rosters across 240 Phase 2 plots and release Verbena working capital.",
+          "assignedPartnerId": "part-verbena-foundation",
+          "assignedPartnerName": "Verbena Climate & Equity Foundation",
+          "dueDate": "2027-01-20",
+          "status": "in_progress",
+          "progressPct": 75,
+          "partnerNote": "Final legal verification received from Thiès cooperative office; bank release queued.",
+          "coordinatorReviewNote": "",
+          "evidenceIds": [
+            "ev-sahel-1"
+          ],
+          "createdAt": "2026-12-27T12:59:34.262Z",
+          "updatedAt": "2026-12-30T12:59:34.262Z"
+        },
+        {
+          "id": "cm-sahel-2",
+          "title": "LoRaWAN Gateway Deployment & Sensor Calibration",
+          "description": "Install 6 solar field gateways and run baseline moisture curve tests with farmer leads.",
+          "assignedPartnerId": "part-dr-kofi-mensah",
+          "assignedPartnerName": "Dr. Kofi Mensah",
+          "dueDate": "2027-02-28",
+          "status": "pending",
+          "progressPct": 10,
+          "partnerNote": "Gateway enclosures prepared in Accra lab.",
+          "coordinatorReviewNote": "",
+          "evidenceIds": [],
+          "createdAt": "2026-12-29T04:59:34.262Z",
+          "updatedAt": "2026-12-30T08:59:34.262Z"
+        }
+      ],
+      "updates": [
+        {
+          "id": "cu-sahel-1",
+          "authorUserId": "acct-ngo-dryland",
+          "authorName": "Fatou Ndiaye",
+          "authorRole": "ngo",
+          "message": "Verbena tranche approved and reserved. Evaluating whether to revise the declined piping request to a March 10 delivery window.",
+          "createdAt": "2026-12-29T20:59:34.262Z"
+        },
+        {
+          "id": "cu-sahel-2",
+          "authorUserId": "acct-part-dr-kofi-mensah",
+          "authorName": "Dr. Kofi Mensah",
+          "authorRole": "expert",
+          "message": "Reviewed sandy loam moisture logs from Phase 1—SMS alert threshold tuning is ready for pilot plots.",
+          "createdAt": "2026-12-30T14:59:34.262Z"
+        }
+      ],
+      "activity": [
+        {
+          "id": "ca-sahel-1",
+          "timestamp": "2026-12-26T02:59:34.262Z",
+          "actorUserId": "acct-ngo-dryland",
+          "actorName": "Fatou Ndiaye",
+          "actorRole": "ngo",
+          "eventType": "collaboration_created",
+          "summary": "Initiated \"Sahel Dry-Season Drip Irrigation Coalition\" across funding, expertise, and piping."
+        },
+        {
+          "id": "ca-sahel-2",
+          "timestamp": "2026-12-27T06:59:34.262Z",
+          "actorUserId": "acct-part-verbena-foundation",
+          "actorName": "Verbena Climate & Equity Foundation",
+          "actorRole": "donor",
+          "eventType": "proposal_accepted",
+          "summary": "Accepted $60,000 working capital grant proposal.",
+          "contributionId": "contrib-sahel-1"
+        },
+        {
+          "id": "ca-sahel-3",
+          "timestamp": "2026-12-29T10:59:34.262Z",
+          "actorUserId": "acct-ngo-dryland",
+          "actorName": "Fatou Ndiaye",
+          "actorRole": "ngo",
+          "eventType": "commitment_approved",
+          "summary": "Approved Verbena Foundation $60,000 grant and reserved donor capacity.",
+          "contributionId": "contrib-sahel-1"
+        },
+        {
+          "id": "ca-sahel-4",
+          "timestamp": "2026-12-29T16:59:34.262Z",
+          "actorUserId": "acct-part-aquapure-supply",
+          "actorName": "Helios & AquaPure Equipment Pool",
+          "actorRole": "provider",
+          "eventType": "proposal_declined",
+          "summary": "Declined HDPE piping dispatch due to January freight lead times.",
+          "contributionId": "contrib-sahel-3"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "ev-sahel-1",
+          "kind": "link",
+          "title": "Phase 2 Drone GIS Plot Roster (240 Farms)",
+          "description": "Verified land-parcel boundaries submitted for cooperative tranche disbursement.",
+          "milestoneId": "cm-sahel-1",
+          "url": "https://example.org/sahel-phase2-plot-roster",
+          "uploadedByUserId": "acct-ngo-dryland",
+          "uploadedByName": "Fatou Ndiaye",
+          "createdAt": "2026-12-29T14:59:34.262Z"
+        }
+      ],
+      "createdAt": "2026-12-26T02:59:34.262Z",
+      "updatedAt": "2026-12-30T14:59:34.262Z"
+    },
+    {
+      "id": "collab-seed-andean",
+      "code": "COL-2026-004",
+      "title": "Andean Mobile Clinic Diagnostics Upgrade",
+      "projectId": "proj-andean-health",
+      "projectTitle": "Andean Mobile Telemedicine Network",
+      "ngoName": "Salud Cordillera Foundation",
+      "region": "Latin America",
+      "country": "Peru",
+      "sourceGapId": "gap-andean-1",
+      "sourceMatchId": "match-seed-2",
+      "problemDescription": "Expanding prenatal and maternal screening across five additional highland valleys required ruggedized point-of-care ultrasound probes and offline FHIR EHR synchronization.",
+      "requiredResources": "4x handheld ultrasound diagnostic kits and 90 specialist hours for FHIR interoperability & offline sync audit.",
+      "targetOutcomes": "Achieve seamless hospital EHR sync over satellite backhaul and double early high-risk maternal referral detection.",
+      "expectedCompletionDate": "2026-12-28",
+      "coordinatorAccountId": "acct-ngo-salud",
+      "coordinatorName": "Dr. Mateo Quispe",
+      "status": "verified",
+      "progressPct": 100,
+      "contributions": [
+        {
+          "id": "contrib-andean-1",
+          "partnerId": "part-medbridge-devices",
+          "partnerName": "MedBridge Portable Diagnostics",
+          "partnerOrganization": "MedBridge Global",
+          "partnerRole": "provider",
+          "gapId": "gap-andean-1",
+          "contributionType": "equipment",
+          "requestedLabel": "4 kits ($32,000)",
+          "amountUsd": 32000,
+          "hours": 0,
+          "quantity": 4,
+          "unit": "kits",
+          "expectedDeliveryDate": "2026-12-10",
+          "proposalMessage": "Deliver 4 ruggedized handheld ultrasound kits calibrated for high-altitude Cusco clinic vans.",
+          "status": "verified",
+          "declineReason": "",
+          "disputeReason": "",
+          "counterProposal": null,
+          "revisionCount": 0,
+          "capacityReserved": true,
+          "reservedUsd": 32000,
+          "reservedHours": 0,
+          "reservedListingQty": 0,
+          "sentAt": "2026-12-11T06:59:34.262Z",
+          "acceptedAt": "2026-12-12T22:59:34.262Z",
+          "approvedAt": "2026-12-13T18:59:34.262Z",
+          "committedAt": "2026-12-15T00:59:34.262Z",
+          "deliveredAt": "2026-12-26T06:59:34.262Z",
+          "verifiedAt": "2026-12-29T06:59:34.262Z",
+          "createdAt": "2026-12-10T20:59:34.262Z",
+          "updatedAt": "2026-12-29T06:59:34.262Z"
+        },
+        {
+          "id": "contrib-andean-2",
+          "partnerId": "part-elena-morales",
+          "partnerName": "Elena Morales",
+          "partnerOrganization": "Andes Digital Health Collective",
+          "partnerRole": "expert",
+          "gapId": "gap-andean-2",
+          "contributionType": "expertise",
+          "requestedLabel": "90 specialist hours",
+          "amountUsd": 16200,
+          "hours": 90,
+          "quantity": 90,
+          "unit": "hours",
+          "expectedDeliveryDate": "2026-12-20",
+          "proposalMessage": "Audit HL7 FHIR offline tablet sync payloads and certify regional hospital integration.",
+          "status": "verified",
+          "declineReason": "",
+          "disputeReason": "",
+          "counterProposal": null,
+          "revisionCount": 0,
+          "capacityReserved": true,
+          "reservedUsd": 0,
+          "reservedHours": 90,
+          "reservedListingQty": 0,
+          "sentAt": "2026-12-12T02:59:34.262Z",
+          "acceptedAt": "2026-12-13T08:59:34.262Z",
+          "approvedAt": "2026-12-14T04:59:34.262Z",
+          "committedAt": "2026-12-15T10:59:34.262Z",
+          "deliveredAt": "2026-12-27T06:59:34.262Z",
+          "verifiedAt": "2026-12-29T18:59:34.262Z",
+          "createdAt": "2026-12-11T16:59:34.262Z",
+          "updatedAt": "2026-12-29T18:59:34.262Z"
+        }
+      ],
+      "milestones": [
+        {
+          "id": "cm-andean-1",
+          "title": "Ultrasound Probe Delivery & Van Calibration",
+          "description": "Deliver, shock-test, and register all 4 portable probes across Cusco vans 1–3.",
+          "assignedPartnerId": "part-medbridge-devices",
+          "assignedPartnerName": "MedBridge Portable Diagnostics",
+          "dueDate": "2026-12-12",
+          "status": "reviewed",
+          "progressPct": 100,
+          "partnerNote": "Signed receipt from Cusco clinic director; battery backup verified at 3,800m.",
+          "coordinatorReviewNote": "Verified in field audit—imaging quality passed prenatal diagnostic checks.",
+          "evidenceIds": [
+            "ev-andean-1"
+          ],
+          "createdAt": "2026-12-14T04:59:34.262Z",
+          "updatedAt": "2026-12-29T06:59:34.262Z"
+        },
+        {
+          "id": "cm-andean-2",
+          "title": "FHIR Offline Sync Security & Reliability Sign-Off",
+          "description": "Complete end-to-end encrypted sync stress test across intermittent satellite windows.",
+          "assignedPartnerId": "part-elena-morales",
+          "assignedPartnerName": "Elena Morales",
+          "dueDate": "2026-12-22",
+          "status": "reviewed",
+          "progressPct": 100,
+          "partnerNote": "Zero record loss across 1,450 simulated dropped-packet sync cycles.",
+          "coordinatorReviewNote": "Approved and deployed to production tablet fleet.",
+          "evidenceIds": [
+            "ev-andean-2"
+          ],
+          "createdAt": "2026-12-14T14:59:34.262Z",
+          "updatedAt": "2026-12-29T18:59:34.262Z"
+        }
+      ],
+      "updates": [
+        {
+          "id": "cu-andean-1",
+          "authorUserId": "acct-ngo-salud",
+          "authorName": "Dr. Mateo Quispe",
+          "authorRole": "ngo",
+          "message": "Coalition complete and verified! All three mobile clinic vans are running portable ultrasound screening with live EHR sync.",
+          "createdAt": "2026-12-29T22:59:34.262Z"
+        }
+      ],
+      "activity": [
+        {
+          "id": "ca-andean-1",
+          "timestamp": "2026-12-10T20:59:34.262Z",
+          "actorUserId": "acct-ngo-salud",
+          "actorName": "Dr. Mateo Quispe",
+          "actorRole": "ngo",
+          "eventType": "collaboration_created",
+          "summary": "Launched \"Andean Mobile Clinic Diagnostics Upgrade\"."
+        },
+        {
+          "id": "ca-andean-2",
+          "timestamp": "2026-12-26T06:59:34.262Z",
+          "actorUserId": "acct-part-medbridge-devices",
+          "actorName": "MedBridge Portable Diagnostics",
+          "actorRole": "provider",
+          "eventType": "resource_delivered",
+          "summary": "Delivered 4 handheld ultrasound kits to Cusco depot.",
+          "contributionId": "contrib-andean-1"
+        },
+        {
+          "id": "ca-andean-3",
+          "timestamp": "2026-12-29T06:59:34.262Z",
+          "actorUserId": "acct-ngo-salud",
+          "actorName": "Dr. Mateo Quispe",
+          "actorRole": "ngo",
+          "eventType": "verification_completed",
+          "summary": "Verified MedBridge ultrasound equipment delivery.",
+          "contributionId": "contrib-andean-1"
+        },
+        {
+          "id": "ca-andean-4",
+          "timestamp": "2026-12-29T18:59:34.262Z",
+          "actorUserId": "acct-ngo-salud",
+          "actorName": "Dr. Mateo Quispe",
+          "actorRole": "ngo",
+          "eventType": "verification_completed",
+          "summary": "Verified Elena Morales FHIR interoperability audit (90 hrs).",
+          "contributionId": "contrib-andean-2"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "ev-andean-1",
+          "kind": "link",
+          "title": "Cusco Ultrasound Receiving Waybill",
+          "description": "Signed delivery receipt covering serial numbers for all 4 probes.",
+          "milestoneId": "cm-andean-1",
+          "url": "https://example.org/andean-ultrasound-waybill",
+          "uploadedByUserId": "acct-part-medbridge-devices",
+          "uploadedByName": "MedBridge Portable Diagnostics",
+          "createdAt": "2026-12-26T08:59:34.262Z"
+        },
+        {
+          "id": "ev-andean-2",
+          "kind": "link",
+          "title": "FHIR Offline Sync Audit Report",
+          "description": "Compliance and packet-loss resilience test summary.",
+          "milestoneId": "cm-andean-2",
+          "url": "https://example.org/andean-fhir-audit-2026",
+          "uploadedByUserId": "acct-part-elena-morales",
+          "uploadedByName": "Elena Morales",
+          "createdAt": "2026-12-27T08:59:34.262Z"
+        }
+      ],
+      "createdAt": "2026-12-10T20:59:34.262Z",
+      "updatedAt": "2026-12-29T22:59:34.262Z"
+    },
+    {
+      "id": "collab-seed-mekong",
+      "code": "COL-2026-005",
+      "title": "Mekong Delta Offline STEM Hub Rollout",
+      "projectId": "proj-mekong-edu",
+      "projectTitle": "Mekong Delta Offline STEM Learning Hubs",
+      "ngoName": "Delta Futures Trust",
+      "region": "Southeast Asia",
+      "country": "Vietnam",
+      "sourceGapId": "gap-mekong-1",
+      "problemDescription": "Eight coastal schools still need rugged IP65 classroom tablets and local teacher mentorship stipends before the next academic semester opens.",
+      "requiredResources": "320 IP65 student tablets with preloaded bilingual STEM curriculum and $34,000 teacher mentorship stipend pool.",
+      "targetOutcomes": "Activate all 18 flood-resilient classroom hubs serving 4,800 rural students with 90%+ teacher retention.",
+      "expectedCompletionDate": "2027-02-15",
+      "coordinatorAccountId": "acct-ngo-delta",
+      "coordinatorName": "Linh Tran",
+      "status": "partially_fulfilled",
+      "progressPct": 68,
+      "contributions": [
+        {
+          "id": "contrib-mekong-1",
+          "partnerId": "part-pacific-edtech",
+          "partnerName": "OpenBridge Learning Hardware",
+          "partnerOrganization": "Southeast Asia EdTech Commons",
+          "partnerRole": "provider",
+          "gapId": "gap-mekong-1",
+          "contributionType": "equipment",
+          "requestedLabel": "320 tablets ($56,000)",
+          "amountUsd": 56000,
+          "hours": 0,
+          "quantity": 320,
+          "unit": "tablets",
+          "expectedDeliveryDate": "2027-01-24",
+          "proposalMessage": "Two-batch shipment of ruggedized student tablets preloaded with localized STEM modules.",
+          "status": "partially_fulfilled",
+          "declineReason": "",
+          "disputeReason": "",
+          "counterProposal": null,
+          "revisionCount": 0,
+          "capacityReserved": true,
+          "reservedUsd": 56000,
+          "reservedHours": 0,
+          "reservedListingQty": 0,
+          "sentAt": "2026-12-20T10:59:34.262Z",
+          "acceptedAt": "2026-12-21T06:59:34.262Z",
+          "approvedAt": "2026-12-22T02:59:34.262Z",
+          "committedAt": "2026-12-22T22:59:34.262Z",
+          "deliveredAt": null,
+          "verifiedAt": null,
+          "createdAt": "2026-12-20T00:59:34.262Z",
+          "updatedAt": "2026-12-30T06:59:34.262Z"
+        },
+        {
+          "id": "contrib-mekong-2",
+          "partnerId": "part-horizon-edu-fund",
+          "partnerName": "Southeast Asia Opportunity Endowment",
+          "partnerOrganization": "Opportunity Endowment",
+          "partnerRole": "donor",
+          "gapId": "gap-mekong-2",
+          "contributionType": "funding",
+          "requestedLabel": "$34,000 grant",
+          "amountUsd": 34000,
+          "hours": 0,
+          "quantity": 34000,
+          "unit": "USD",
+          "expectedDeliveryDate": "2027-01-15",
+          "proposalMessage": "Annual teacher mentorship cohort stipends supporting peer coaching across all 18 Delta schools.",
+          "status": "in_progress",
+          "declineReason": "",
+          "disputeReason": "",
+          "counterProposal": null,
+          "revisionCount": 0,
+          "capacityReserved": true,
+          "reservedUsd": 34000,
+          "reservedHours": 0,
+          "reservedListingQty": 0,
+          "sentAt": "2026-12-20T20:59:34.262Z",
+          "acceptedAt": "2026-12-21T16:59:34.262Z",
+          "approvedAt": "2026-12-22T12:59:34.262Z",
+          "committedAt": "2026-12-23T08:59:34.262Z",
+          "deliveredAt": null,
+          "verifiedAt": null,
+          "createdAt": "2026-12-20T10:59:34.262Z",
+          "updatedAt": "2026-12-30T00:59:34.262Z"
+        }
+      ],
+      "milestones": [
+        {
+          "id": "cm-mekong-1",
+          "title": "Batch 1 Shipment (200 Tablets to Can Tho Schools)",
+          "description": "Deliver first 200 preloaded tablets to 5 coastal schools and verify charging carts.",
+          "assignedPartnerId": "part-pacific-edtech",
+          "assignedPartnerName": "OpenBridge Learning Hardware",
+          "dueDate": "2027-01-05",
+          "status": "completed",
+          "progressPct": 100,
+          "partnerNote": "200 tablets signed off by Can Tho District; remaining 120 units clearing imaging QA.",
+          "coordinatorReviewNote": "",
+          "evidenceIds": [
+            "ev-mekong-1"
+          ],
+          "createdAt": "2026-12-22T12:59:34.262Z",
+          "updatedAt": "2026-12-30T06:59:34.262Z"
+        },
+        {
+          "id": "cm-mekong-2",
+          "title": "Semester 1 Teacher Mentorship Stipend Disbursement",
+          "description": "Distribute Q1 coaching stipends to 24 university teacher fellows.",
+          "assignedPartnerId": "part-horizon-edu-fund",
+          "assignedPartnerName": "Southeast Asia Opportunity Endowment",
+          "dueDate": "2027-01-20",
+          "status": "in_progress",
+          "progressPct": 55,
+          "partnerNote": "13 of 24 fellows onboarded and paid for Q1.",
+          "coordinatorReviewNote": "",
+          "evidenceIds": [],
+          "createdAt": "2026-12-23T03:59:34.262Z",
+          "updatedAt": "2026-12-30T02:59:34.262Z"
+        }
+      ],
+      "updates": [
+        {
+          "id": "cu-mekong-1",
+          "authorUserId": "acct-part-pacific-edtech",
+          "authorName": "OpenBridge Learning Hardware",
+          "authorRole": "provider",
+          "message": "Batch 1 (200/320 tablets) delivered ahead of schedule. Batch 2 (120 units) departs Singapore depot next week.",
+          "createdAt": "2026-12-30T06:59:34.262Z"
+        }
+      ],
+      "activity": [
+        {
+          "id": "ca-mekong-1",
+          "timestamp": "2026-12-20T00:59:34.262Z",
+          "actorUserId": "acct-ngo-delta",
+          "actorName": "Linh Tran",
+          "actorRole": "ngo",
+          "eventType": "collaboration_created",
+          "summary": "Created \"Mekong Delta Offline STEM Hub Rollout\"."
+        },
+        {
+          "id": "ca-mekong-2",
+          "timestamp": "2026-12-30T06:59:34.262Z",
+          "actorUserId": "acct-part-pacific-edtech",
+          "actorName": "OpenBridge Learning Hardware",
+          "actorRole": "provider",
+          "eventType": "partially_fulfilled",
+          "summary": "Delivered 200 of 320 student tablets (Batch 1 complete).",
+          "contributionId": "contrib-mekong-1"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "ev-mekong-1",
+          "kind": "link",
+          "title": "Can Tho Batch 1 Delivery Manifest (200 Tablets)",
+          "description": "School-by-school asset serial manifest and signed intake sheet.",
+          "milestoneId": "cm-mekong-1",
+          "url": "https://example.org/mekong-batch1-manifest",
+          "uploadedByUserId": "acct-part-pacific-edtech",
+          "uploadedByName": "OpenBridge Learning Hardware",
+          "createdAt": "2026-12-30T06:59:34.262Z"
+        }
+      ],
+      "createdAt": "2026-12-20T00:59:34.262Z",
+      "updatedAt": "2026-12-30T06:59:34.262Z"
+    },
+    {
+      "id": "collab-seed-amman",
+      "code": "COL-2026-006",
+      "title": "Amman Shelter Cooling & Cistern Retrofit",
+      "projectId": "proj-jordan-housing",
+      "projectTitle": "Amman Urban Cooling & Refugee Shelter Retrofit",
+      "ngoName": "Levant Civic Shelter",
+      "region": "MENA",
+      "country": "Jordan",
+      "sourceGapId": "gap-jordan-1",
+      "problemDescription": "Preparing a coordinated engineering and catalytic funding coalition to install reflective cool roofs and rooftop rainwater cisterns on 150 shelters before peak summer heat exceeding 41°C.",
+      "requiredResources": "75 hrs structural thermal engineering review and $90,000 Phase 1 reflective coating capital.",
+      "targetOutcomes": "Reduce indoor peak temperatures by 5°C across 150 family shelters and certify safe rooftop cistern capacity.",
+      "expectedCompletionDate": "2027-04-30",
+      "coordinatorAccountId": "acct-ngo-levant",
+      "coordinatorName": "Tariq Al-Mansoor",
+      "status": "draft",
+      "progressPct": 0,
+      "contributions": [
+        {
+          "id": "contrib-amman-1",
+          "partnerId": "part-omar-haddad",
+          "partnerName": "Omar Haddad",
+          "partnerOrganization": "Civic Heat Architecture Lab",
+          "partnerRole": "expert",
+          "gapId": "gap-jordan-2",
+          "contributionType": "expertise",
+          "requestedLabel": "75 specialist hours",
+          "amountUsd": 13500,
+          "hours": 75,
+          "quantity": 75,
+          "unit": "hours",
+          "expectedDeliveryDate": "2027-02-18",
+          "proposalMessage": "Draft scope: verify roof-load limits for 150 shelter units prior to mounting 1,000L rainwater cisterns.",
+          "status": "draft",
+          "declineReason": "",
+          "disputeReason": "",
+          "counterProposal": null,
+          "revisionCount": 0,
+          "capacityReserved": false,
+          "reservedUsd": 0,
+          "reservedHours": 0,
+          "reservedListingQty": 0,
+          "sentAt": null,
+          "acceptedAt": null,
+          "approvedAt": null,
+          "committedAt": null,
+          "deliveredAt": null,
+          "verifiedAt": null,
+          "createdAt": "2026-12-30T20:59:34.262Z",
+          "updatedAt": "2026-12-30T20:59:34.262Z"
+        },
+        {
+          "id": "contrib-amman-2",
+          "partnerId": "part-david-takahashi",
+          "partnerName": "David Takahashi",
+          "partnerOrganization": "Pacific Horizon Impact Fund",
+          "partnerRole": "donor",
+          "gapId": "gap-jordan-1",
+          "contributionType": "funding",
+          "requestedLabel": "$90,000 grant",
+          "amountUsd": 90000,
+          "hours": 0,
+          "quantity": 90000,
+          "unit": "USD",
+          "expectedDeliveryDate": "2027-02-28",
+          "proposalMessage": "Draft request for Phase 1 reflective roof coating and insulation materials ahead of summer heatwave.",
+          "status": "draft",
+          "declineReason": "",
+          "disputeReason": "",
+          "counterProposal": null,
+          "revisionCount": 0,
+          "capacityReserved": false,
+          "reservedUsd": 0,
+          "reservedHours": 0,
+          "reservedListingQty": 0,
+          "sentAt": null,
+          "acceptedAt": null,
+          "approvedAt": null,
+          "committedAt": null,
+          "deliveredAt": null,
+          "verifiedAt": null,
+          "createdAt": "2026-12-30T20:59:34.262Z",
+          "updatedAt": "2026-12-30T20:59:34.262Z"
+        }
+      ],
+      "milestones": [],
+      "updates": [],
+      "activity": [
+        {
+          "id": "ca-amman-1",
+          "timestamp": "2026-12-30T20:59:34.262Z",
+          "actorUserId": "acct-ngo-levant",
+          "actorName": "Tariq Al-Mansoor",
+          "actorRole": "ngo",
+          "eventType": "collaboration_created",
+          "summary": "Staged draft coalition \"Amman Shelter Cooling & Cistern Retrofit\" awaiting proposal dispatch."
+        }
+      ],
+      "evidence": [],
+      "createdAt": "2026-12-30T20:59:34.262Z",
+      "updatedAt": "2026-12-30T20:59:34.262Z"
+    }
+  ],
+  "verifications": [
+    {
+      "id": "ver-seed-andean-1",
+      "code": "VER-2026-001",
+      "collaborationId": "collab-seed-andean",
+      "collaborationCode": "COL-2026-004",
+      "contributionId": "contrib-andean-1",
+      "projectId": "proj-andean-health",
+      "projectTitle": "Andean Mobile Telemedicine Network",
+      "partnerId": "part-medbridge-devices",
+      "partnerName": "MedBridge Portable Diagnostics",
+      "partnerOrganization": "MedBridge Global",
+      "partnerRole": "provider",
+      "gapId": "gap-andean-1",
+      "gapTitle": "Handheld Ultrasound & Diagnostic Kits",
+      "contributionType": "equipment",
+      "committedLabel": "4 kits ($32,000)",
+      "committedAmountUsd": 32000,
+      "committedHours": 0,
+      "committedQuantity": 4,
+      "unit": "kits",
+      "expectedDeliveryDate": "2026-12-28",
+      "deliveredAmountUsd": 32000,
+      "deliveredHours": 0,
+      "deliveredQuantity": 4,
+      "actualCompletionDate": "2026-12-27",
+      "delayReason": "",
+      "externalDelayExempt": false,
+      "verifiedAmountUsd": 32000,
+      "verifiedHours": 0,
+      "verifiedQuantity": 4,
+      "beneficiariesSupportedVerified": 1450,
+      "beneficiaryEvidenceNote": "Cusco regional clinic intake registry signed by 4 rural health post leads.",
+      "status": "verified",
+      "evidence": [
+        {
+          "id": "vev-seed-andean-1a",
+          "kind": "link",
+          "evidenceType": "delivery_confirmation",
+          "visibility": "shared",
+          "title": "Cusco Customs & Clinic Receiving Manifest",
+          "description": "Signed handover sheet confirming 4 handheld ultrasound kits calibrated and received.",
+          "referenceInfo": "MAN-PE-2026-4418",
+          "url": "https://example.org/evidence/cusco-ultrasound-manifest",
+          "submittedByUserId": "acc-medbridge",
+          "submittedByName": "MedBridge Portable Diagnostics",
+          "submittedAt": "2026-12-27T06:59:34.262Z"
+        },
+        {
+          "id": "vev-seed-andean-1b",
+          "kind": "link",
+          "evidenceType": "photograph",
+          "visibility": "shared",
+          "title": "Field Calibration Photos — Urubamba & Chinchero Posts",
+          "description": "Timestamped intake inspection photos showing probe serial numbers matching packing list.",
+          "referenceInfo": "SN-MB8841..MB8844",
+          "url": "https://example.org/evidence/urubamba-calibration-photos",
+          "submittedByUserId": "acc-medbridge",
+          "submittedByName": "MedBridge Portable Diagnostics",
+          "submittedAt": "2026-12-28T06:59:34.262Z"
+        }
+      ],
+      "rejectionReason": "",
+      "disputeReason": "",
+      "reviewNote": "Serial numbers and clinic intake signatures independently confirmed by regional coordinator.",
+      "requestedAdditionalEvidence": false,
+      "verifiedByUserId": "workspace-open",
+      "verifiedByName": "Dr. Luz Quispe (NGO Verifier)",
+      "verifiedAt": "2026-12-30T06:59:34.262Z",
+      "locked": true,
+      "auditLog": [
+        {
+          "id": "va-seed-1c",
+          "timestamp": "2026-12-30T06:59:34.262Z",
+          "actorUserId": "workspace-open",
+          "actorName": "Dr. Luz Quispe (NGO Verifier)",
+          "actorRole": "admin",
+          "action": "verified",
+          "fromStatus": "under_review",
+          "toStatus": "verified",
+          "note": "Independently verified 4/4 handheld ultrasound kits and signed clinic intake supporting 1,450 patients.",
+          "deliveredAmountUsd": 32000,
+          "deliveredQuantity": 4
+        },
+        {
+          "id": "va-seed-1b",
+          "timestamp": "2026-12-28T06:59:34.262Z",
+          "actorUserId": "acc-medbridge",
+          "actorName": "MedBridge Portable Diagnostics",
+          "actorRole": "provider",
+          "action": "evidence_submitted",
+          "fromStatus": "not_submitted",
+          "toStatus": "submitted",
+          "note": "Submitted delivery manifest and field calibration photographs.",
+          "deliveredAmountUsd": 32000,
+          "deliveredQuantity": 4
+        },
+        {
+          "id": "va-seed-1a",
+          "timestamp": "2026-12-19T06:59:34.262Z",
+          "actorUserId": "system",
+          "actorName": "Fieldbridge Verification Registry",
+          "actorRole": "admin",
+          "action": "record_created",
+          "toStatus": "not_submitted",
+          "note": "Created verification record upon collaboration commitment."
+        }
+      ],
+      "createdAt": "2026-12-19T06:59:34.262Z",
+      "updatedAt": "2026-12-30T06:59:34.262Z"
+    },
+    {
+      "id": "ver-seed-andean-2",
+      "code": "VER-2026-002",
+      "collaborationId": "collab-seed-andean",
+      "collaborationCode": "COL-2026-004",
+      "contributionId": "contrib-andean-2",
+      "projectId": "proj-andean-health",
+      "projectTitle": "Andean Mobile Telemedicine Network",
+      "partnerId": "part-elena-morales",
+      "partnerName": "Elena Morales",
+      "partnerOrganization": "Andes Digital Health Collective",
+      "partnerRole": "expert",
+      "gapId": "gap-andean-2",
+      "gapTitle": "Telehealth Interoperability & FHIR Audit",
+      "contributionType": "expertise",
+      "committedLabel": "90 specialist hours",
+      "committedAmountUsd": 16200,
+      "committedHours": 90,
+      "committedQuantity": 90,
+      "unit": "hours",
+      "expectedDeliveryDate": "2026-12-29",
+      "deliveredAmountUsd": 16200,
+      "deliveredHours": 90,
+      "deliveredQuantity": 90,
+      "actualCompletionDate": "2026-12-28",
+      "delayReason": "",
+      "externalDelayExempt": false,
+      "verifiedAmountUsd": 16200,
+      "verifiedHours": 90,
+      "verifiedQuantity": 90,
+      "beneficiariesSupportedVerified": 0,
+      "beneficiaryEvidenceNote": "Technical system enablement supporting clinic triage workflows (beneficiaries counted under hardware deployment).",
+      "status": "verified",
+      "evidence": [
+        {
+          "id": "vev-seed-andean-2a",
+          "kind": "link",
+          "evidenceType": "service_report",
+          "visibility": "shared",
+          "title": "FHIR R4 Integration & Offline Sync Timesheet Log",
+          "description": "90 completed engineering hours with merged pull request tags and clinic QA sign-off.",
+          "referenceInfo": "REL-FHIR-2026.12",
+          "url": "https://example.org/evidence/fhir-service-report",
+          "submittedByUserId": "acc-elena",
+          "submittedByName": "Elena Morales",
+          "submittedAt": "2026-12-28T06:59:34.262Z"
+        }
+      ],
+      "rejectionReason": "",
+      "disputeReason": "",
+      "reviewNote": "Verified end-to-end offline diagnostic sync at 2 pilot clinics and confirmed timesheet.",
+      "requestedAdditionalEvidence": false,
+      "verifiedByUserId": "workspace-open",
+      "verifiedByName": "Dr. Luz Quispe (NGO Verifier)",
+      "verifiedAt": "2026-12-30T06:59:34.262Z",
+      "locked": true,
+      "auditLog": [
+        {
+          "id": "va-seed-2b",
+          "timestamp": "2026-12-30T06:59:34.262Z",
+          "actorUserId": "workspace-open",
+          "actorName": "Dr. Luz Quispe (NGO Verifier)",
+          "actorRole": "admin",
+          "action": "verified",
+          "fromStatus": "under_review",
+          "toStatus": "verified",
+          "note": "90 specialist hours verified against signed QA acceptance report.",
+          "deliveredAmountUsd": 16200,
+          "deliveredHours": 90
+        },
+        {
+          "id": "va-seed-2a",
+          "timestamp": "2026-12-28T06:59:34.262Z",
+          "actorUserId": "acc-elena",
+          "actorName": "Elena Morales",
+          "actorRole": "expert",
+          "action": "evidence_submitted",
+          "fromStatus": "not_submitted",
+          "toStatus": "submitted",
+          "note": "Uploaded FHIR integration completion report and hours log.",
+          "deliveredHours": 90
+        }
+      ],
+      "createdAt": "2026-12-17T06:59:34.262Z",
+      "updatedAt": "2026-12-30T06:59:34.262Z"
+    },
+    {
+      "id": "ver-seed-mekong-1",
+      "code": "VER-2026-003",
+      "collaborationId": "collab-seed-mekong",
+      "collaborationCode": "COL-2026-005",
+      "contributionId": "contrib-mekong-1",
+      "projectId": "proj-mekong-edu",
+      "projectTitle": "Mekong Delta Offline STEM Learning Hubs",
+      "partnerId": "part-pacific-edtech",
+      "partnerName": "OpenBridge Learning Hardware",
+      "partnerOrganization": "Southeast Asia EdTech Commons",
+      "partnerRole": "provider",
+      "gapId": "gap-mekong-1",
+      "gapTitle": "Low-Power Rugged Student Tablets (320 units)",
+      "contributionType": "equipment",
+      "committedLabel": "320 tablets ($56,000)",
+      "committedAmountUsd": 56000,
+      "committedHours": 0,
+      "committedQuantity": 320,
+      "unit": "tablets",
+      "expectedDeliveryDate": "2027-01-24",
+      "deliveredAmountUsd": 31500,
+      "deliveredHours": 0,
+      "deliveredQuantity": 180,
+      "actualCompletionDate": "2026-12-29",
+      "delayReason": "Batch 2 (140 tablets) delayed at Can Tho port customs clearance.",
+      "externalDelayExempt": true,
+      "verifiedAmountUsd": 31500,
+      "verifiedHours": 0,
+      "verifiedQuantity": 180,
+      "beneficiariesSupportedVerified": 540,
+      "beneficiaryEvidenceNote": "Attendance rosters from 6 participating Mekong primary schools confirming Batch 1 issuance.",
+      "status": "partially_verified",
+      "evidence": [
+        {
+          "id": "vev-seed-mekong-1a",
+          "kind": "link",
+          "evidenceType": "delivery_confirmation",
+          "visibility": "shared",
+          "title": "Batch 1 School Handover Receipt (180 IP65 Tablets)",
+          "description": "Signed delivery receipts across Can Tho and Ben Tre learning hubs; 140 remaining in customs.",
+          "referenceInfo": "BL-CT-2026-091",
+          "url": "https://example.org/evidence/mekong-batch1-receipt",
+          "submittedByUserId": "acc-edtech",
+          "submittedByName": "OpenBridge Learning Hardware",
+          "submittedAt": "2026-12-29T06:59:34.262Z"
+        },
+        {
+          "id": "vev-seed-mekong-1b",
+          "kind": "link",
+          "evidenceType": "supporting_document",
+          "visibility": "private",
+          "title": "Customs Hold Notice (Internal Coordinator Copy)",
+          "description": "Port authority clearance docket documenting external shipping hold for Batch 2.",
+          "referenceInfo": "CUS-VN-88321",
+          "url": "https://example.org/evidence/customs-hold-notice",
+          "submittedByUserId": "acc-edtech",
+          "submittedByName": "OpenBridge Learning Hardware",
+          "submittedAt": "2026-12-29T06:59:34.262Z"
+        }
+      ],
+      "rejectionReason": "",
+      "disputeReason": "",
+      "reviewNote": "Verified 180/320 tablets on site. Batch 2 customs delay marked external/exempt pending final clearance.",
+      "requestedAdditionalEvidence": true,
+      "verifiedByUserId": "workspace-open",
+      "verifiedByName": "Fieldbridge Coordinator",
+      "verifiedAt": "2026-12-30T06:59:34.262Z",
+      "locked": false,
+      "auditLog": [
+        {
+          "id": "va-seed-3b",
+          "timestamp": "2026-12-30T06:59:34.262Z",
+          "actorUserId": "workspace-open",
+          "actorName": "Fieldbridge Coordinator",
+          "actorRole": "admin",
+          "action": "partially_verified",
+          "fromStatus": "under_review",
+          "toStatus": "partially_verified",
+          "note": "Verified Batch 1 (180 tablets, $31,500) supporting 540 students. Requested delivery confirmation for remaining 140 tablets.",
+          "deliveredAmountUsd": 31500,
+          "deliveredQuantity": 180
+        },
+        {
+          "id": "va-seed-3a",
+          "timestamp": "2026-12-29T06:59:34.262Z",
+          "actorUserId": "acc-edtech",
+          "actorName": "OpenBridge Learning Hardware",
+          "actorRole": "provider",
+          "action": "evidence_submitted",
+          "fromStatus": "not_submitted",
+          "toStatus": "submitted",
+          "note": "Submitted Batch 1 school receipts and private customs hold notice.",
+          "deliveredAmountUsd": 31500,
+          "deliveredQuantity": 180
+        }
+      ],
+      "createdAt": "2026-12-22T06:59:34.262Z",
+      "updatedAt": "2026-12-30T06:59:34.262Z"
+    },
+    {
+      "id": "ver-seed-turkana-3",
+      "code": "VER-2026-004",
+      "collaborationId": "collab-seed-turkana",
+      "collaborationCode": "COL-2026-001",
+      "contributionId": "contrib-turkana-3",
+      "projectId": "proj-turkana-water",
+      "projectTitle": "Turkana Solar Water Filtration Network",
+      "partnerId": "part-david-takahashi",
+      "partnerName": "David Takahashi",
+      "partnerOrganization": "Pacific Horizon Impact Fund",
+      "partnerRole": "donor",
+      "gapId": "gap-turkana-3",
+      "gapTitle": "Site 5 & 6 Distribution Piping Grant",
+      "contributionType": "funding",
+      "committedLabel": "$40,000 HDPE piping grant",
+      "committedAmountUsd": 40000,
+      "committedHours": 0,
+      "committedQuantity": 40000,
+      "unit": "USD",
+      "expectedDeliveryDate": "2027-01-10",
+      "deliveredAmountUsd": 40000,
+      "deliveredHours": 0,
+      "deliveredQuantity": 40000,
+      "actualCompletionDate": "2026-12-30",
+      "delayReason": "",
+      "externalDelayExempt": false,
+      "verifiedAmountUsd": 0,
+      "verifiedHours": 0,
+      "verifiedQuantity": 0,
+      "status": "under_review",
+      "evidence": [
+        {
+          "id": "vev-seed-turkana-3a",
+          "kind": "link",
+          "evidenceType": "supporting_document",
+          "visibility": "private",
+          "title": "SWIFT Wire Disbursement Advice ($40,000)",
+          "description": "Bank transfer receipt to Turkana Basin Water Trust escrow account.",
+          "referenceInfo": "WT-KE-20261229-712",
+          "url": "https://example.org/evidence/turkana-wire-receipt",
+          "submittedByUserId": "acc-david",
+          "submittedByName": "David Takahashi",
+          "submittedAt": "2026-12-30T06:59:34.262Z"
+        }
+      ],
+      "rejectionReason": "",
+      "disputeReason": "",
+      "reviewNote": "Awaiting NGO finance officer bank settlement confirmation before marking verified.",
+      "requestedAdditionalEvidence": false,
+      "verifiedByUserId": null,
+      "verifiedByName": null,
+      "verifiedAt": null,
+      "locked": false,
+      "auditLog": [
+        {
+          "id": "va-seed-4b",
+          "timestamp": "2026-12-30T06:59:34.262Z",
+          "actorUserId": "workspace-open",
+          "actorName": "Fieldbridge Coordinator",
+          "actorRole": "admin",
+          "action": "moved_to_review",
+          "fromStatus": "submitted",
+          "toStatus": "under_review",
+          "note": "Forwarded private wire receipt to NGO treasurer for settlement check."
+        },
+        {
+          "id": "va-seed-4a",
+          "timestamp": "2026-12-30T06:59:34.262Z",
+          "actorUserId": "acc-david",
+          "actorName": "David Takahashi",
+          "actorRole": "donor",
+          "action": "evidence_submitted",
+          "fromStatus": "not_submitted",
+          "toStatus": "submitted",
+          "note": "Submitted wire disbursement receipt for $40,000 capital grant.",
+          "deliveredAmountUsd": 40000
+        }
+      ],
+      "createdAt": "2026-12-25T06:59:34.262Z",
+      "updatedAt": "2026-12-30T06:59:34.262Z"
+    },
+    {
+      "id": "ver-seed-sahel-1",
+      "code": "VER-2026-005",
+      "collaborationId": "collab-seed-sahel",
+      "collaborationCode": "COL-2026-003",
+      "contributionId": "contrib-sahel-1",
+      "projectId": "proj-sahel-ag",
+      "projectTitle": "Sahel Precision Drip Irrigation Cooperative",
+      "partnerId": "part-verbena-foundation",
+      "partnerName": "Verbena Climate & Equity Foundation",
+      "partnerOrganization": "Verbena Foundation",
+      "partnerRole": "donor",
+      "gapId": "gap-sahel-1",
+      "gapTitle": "Dry-Season Expansion Capital Pool",
+      "contributionType": "funding",
+      "committedLabel": "$60,000 grant",
+      "committedAmountUsd": 60000,
+      "committedHours": 0,
+      "committedQuantity": 60000,
+      "unit": "USD",
+      "expectedDeliveryDate": "2027-01-18",
+      "deliveredAmountUsd": 0,
+      "deliveredHours": 0,
+      "deliveredQuantity": 0,
+      "actualCompletionDate": null,
+      "delayReason": "",
+      "externalDelayExempt": false,
+      "verifiedAmountUsd": 0,
+      "verifiedHours": 0,
+      "verifiedQuantity": 0,
+      "status": "not_submitted",
+      "evidence": [],
+      "rejectionReason": "",
+      "disputeReason": "",
+      "reviewNote": "",
+      "requestedAdditionalEvidence": false,
+      "verifiedByUserId": null,
+      "verifiedByName": null,
+      "verifiedAt": null,
+      "locked": false,
+      "auditLog": [
+        {
+          "id": "va-seed-5a",
+          "timestamp": "2026-12-27T06:59:34.262Z",
+          "actorUserId": "system",
+          "actorName": "Fieldbridge Verification Registry",
+          "actorRole": "admin",
+          "action": "record_created",
+          "toStatus": "not_submitted",
+          "note": "Awaiting grant disbursement confirmation and bank reference from Verbena Climate & Equity Foundation."
+        }
+      ],
+      "createdAt": "2026-12-27T06:59:34.262Z",
+      "updatedAt": "2026-12-27T06:59:34.262Z"
+    },
+    {
+      "id": "ver-seed-mekong-2",
+      "code": "VER-2026-006",
+      "collaborationId": "collab-seed-mekong",
+      "collaborationCode": "COL-2026-005",
+      "contributionId": "contrib-mekong-2",
+      "projectId": "proj-mekong-edu",
+      "projectTitle": "Mekong Delta Offline STEM Learning Hubs",
+      "partnerId": "part-horizon-edu-fund",
+      "partnerName": "Southeast Asia Opportunity Endowment",
+      "partnerOrganization": "Opportunity Endowment",
+      "partnerRole": "donor",
+      "gapId": "gap-mekong-2",
+      "gapTitle": "Teacher Mentorship & Cohort Stipend Fund",
+      "contributionType": "funding",
+      "committedLabel": "$34,000 grant",
+      "committedAmountUsd": 34000,
+      "committedHours": 0,
+      "committedQuantity": 34000,
+      "unit": "USD",
+      "expectedDeliveryDate": "2027-01-15",
+      "deliveredAmountUsd": 22000,
+      "deliveredHours": 0,
+      "deliveredQuantity": 22000,
+      "actualCompletionDate": "2026-12-29",
+      "delayReason": "Second tranche scheduled pending Batch 2 customs clearance.",
+      "externalDelayExempt": true,
+      "verifiedAmountUsd": 0,
+      "verifiedHours": 0,
+      "verifiedQuantity": 0,
+      "status": "submitted",
+      "evidence": [
+        {
+          "id": "vev-seed-mekong-2a",
+          "kind": "link",
+          "evidenceType": "supporting_document",
+          "visibility": "shared",
+          "title": "Tranche 1 Grant Disbursement Notice ($22,000)",
+          "description": "Endowment transfer advice covering teacher training & solar charging kits.",
+          "referenceInfo": "SAOE-2026-TR1",
+          "url": "https://example.org/evidence/saoe-tranche1",
+          "submittedByUserId": "acc-horizon",
+          "submittedByName": "Southeast Asia Opportunity Endowment",
+          "submittedAt": "2026-12-29T06:59:34.262Z"
+        }
+      ],
+      "rejectionReason": "",
+      "disputeReason": "",
+      "reviewNote": "",
+      "requestedAdditionalEvidence": false,
+      "verifiedByUserId": null,
+      "verifiedByName": null,
+      "verifiedAt": null,
+      "locked": false,
+      "auditLog": [
+        {
+          "id": "va-seed-6a",
+          "timestamp": "2026-12-29T06:59:34.262Z",
+          "actorUserId": "acc-horizon",
+          "actorName": "Southeast Asia Opportunity Endowment",
+          "actorRole": "donor",
+          "action": "evidence_submitted",
+          "fromStatus": "not_submitted",
+          "toStatus": "submitted",
+          "note": "Submitted Tranche 1 disbursement notice ($22,000 of $34,000 committed).",
+          "deliveredAmountUsd": 22000
+        }
+      ],
+      "createdAt": "2026-12-23T06:59:34.262Z",
+      "updatedAt": "2026-12-29T06:59:34.262Z"
+    },
+    {
+      "id": "ver-seed-hist-medbridge",
+      "code": "VER-2026-007",
+      "collaborationId": "collab-seed-andean",
+      "collaborationCode": "COL-2025-019",
+      "contributionId": "contrib-hist-medbridge-1",
+      "projectId": "proj-andean-health",
+      "projectTitle": "Andean Mobile Telemedicine Network",
+      "partnerId": "part-medbridge-devices",
+      "partnerName": "MedBridge Portable Diagnostics",
+      "partnerOrganization": "MedBridge Labs",
+      "partnerRole": "provider",
+      "contributionType": "equipment",
+      "committedLabel": "3 portable ECG kits ($18,000)",
+      "committedAmountUsd": 18000,
+      "committedHours": 0,
+      "committedQuantity": 3,
+      "unit": "kits",
+      "expectedDeliveryDate": "2026-10-15",
+      "deliveredAmountUsd": 18000,
+      "deliveredHours": 0,
+      "deliveredQuantity": 3,
+      "actualCompletionDate": "2026-10-12",
+      "delayReason": "",
+      "externalDelayExempt": false,
+      "verifiedAmountUsd": 18000,
+      "verifiedHours": 0,
+      "verifiedQuantity": 3,
+      "beneficiariesSupportedVerified": 620,
+      "beneficiaryEvidenceNote": "Verified clinic logbook from Phase 1 screening drive.",
+      "status": "verified",
+      "evidence": [
+        {
+          "id": "vev-seed-hist-mb-1",
+          "kind": "link",
+          "evidenceType": "delivery_confirmation",
+          "visibility": "shared",
+          "title": "Phase 1 ECG Kits Receiving Report",
+          "description": "Signed clinic intake log for 3 ECG units deployed prior to telemedicine rollout.",
+          "referenceInfo": "ECG-2026-1012",
+          "url": "https://example.org/evidence/ecg-phase1-receipt",
+          "submittedByUserId": "acc-medbridge",
+          "submittedByName": "MedBridge Portable Diagnostics",
+          "submittedAt": "2026-10-12T10:00:00.000Z"
+        }
+      ],
+      "rejectionReason": "",
+      "disputeReason": "",
+      "reviewNote": "Delivered 3 days ahead of schedule; all units confirmed operational.",
+      "requestedAdditionalEvidence": false,
+      "verifiedByUserId": "workspace-open",
+      "verifiedByName": "Dr. Luz Quispe (NGO Verifier)",
+      "verifiedAt": "2026-10-14T15:00:00.000Z",
+      "locked": true,
+      "auditLog": [
+        {
+          "id": "va-seed-7a",
+          "timestamp": "2026-10-14T15:00:00.000Z",
+          "actorUserId": "workspace-open",
+          "actorName": "Dr. Luz Quispe (NGO Verifier)",
+          "actorRole": "admin",
+          "action": "verified",
+          "fromStatus": "under_review",
+          "toStatus": "verified",
+          "note": "Phase 1 ECG kits verified on time.",
+          "deliveredAmountUsd": 18000,
+          "deliveredQuantity": 3
+        }
+      ],
+      "createdAt": "2026-09-20T09:00:00.000Z",
+      "updatedAt": "2026-10-14T15:00:00.000Z"
+    }
+  ],
+  "authAccounts": [
+    {
+      "id": "acct-part-sarah-jenkins",
+      "email": "s.jenkins@bluecurrent-eng.org",
+      "name": "Sarah Jenkins, P.E.",
+      "organization": "BlueCurrent Hydro Engineering",
+      "role": "expert",
+      "partnerId": "part-sarah-jenkins",
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "acct-part-david-takahashi",
+      "email": "dtakahashi@pacifichorizon.fund",
+      "name": "David Takahashi",
+      "organization": "Pacific Horizon Impact Fund",
+      "role": "donor",
+      "partnerId": "part-david-takahashi",
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "acct-part-aquapure-supply",
+      "email": "dispatch@aquapure-relief.org",
+      "name": "Helios & AquaPure Equipment Pool",
+      "organization": "AquaPure Humanitarian Logistics",
+      "role": "provider",
+      "partnerId": "part-aquapure-supply",
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "acct-part-nordic-solar",
+      "email": "partners@solgrid-coop.org",
+      "name": "SolGrid Hardware Cooperative",
+      "organization": "Nordic Clean Power Trust",
+      "role": "provider",
+      "partnerId": "part-nordic-solar",
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "acct-part-atlas-freight",
+      "email": "ops@meridianfreight.org",
+      "name": "Meridian Highland Logistics",
+      "organization": "Meridian Field Freight",
+      "role": "provider",
+      "partnerId": "part-atlas-freight",
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "acct-part-verbena-foundation",
+      "email": "grants@verbena-foundation.org",
+      "name": "Verbena Climate & Equity Foundation",
+      "organization": "Verbena Foundation",
+      "role": "donor",
+      "partnerId": "part-verbena-foundation",
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "acct-part-dr-kofi-mensah",
+      "email": "k.mensah@agrodatalab.org",
+      "name": "Dr. Kofi Mensah",
+      "organization": "West Africa AgroData Lab",
+      "role": "expert",
+      "partnerId": "part-dr-kofi-mensah",
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "acct-part-medbridge-devices",
+      "email": "supply@medbridge-latam.org",
+      "name": "MedBridge Portable Diagnostics",
+      "organization": "MedBridge Global",
+      "role": "provider",
+      "partnerId": "part-medbridge-devices",
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "acct-part-elena-morales",
+      "email": "elena@andesdigitalhealth.org",
+      "name": "Elena Morales",
+      "organization": "Andes Digital Health Collective",
+      "role": "expert",
+      "partnerId": "part-elena-morales",
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "acct-part-pacific-edtech",
+      "email": "hubs@openbridge-sea.org",
+      "name": "OpenBridge Learning Hardware",
+      "organization": "Southeast Asia EdTech Commons",
+      "role": "provider",
+      "partnerId": "part-pacific-edtech",
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "acct-part-omar-haddad",
+      "email": "o.haddad@civicheat.org",
+      "name": "Omar Haddad",
+      "organization": "Civic Heat Architecture Lab",
+      "role": "expert",
+      "partnerId": "part-omar-haddad",
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "acct-part-horizon-edu-fund",
+      "email": "awards@sea-endowment.org",
+      "name": "Southeast Asia Opportunity Endowment",
+      "organization": "Opportunity Endowment",
+      "role": "donor",
+      "partnerId": "part-horizon-edu-fund",
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "acct-ngo-riftvalley",
+      "email": "amina@riftvalleywater.org",
+      "name": "Amina Odhiambo",
+      "organization": "Rift Valley Water Commons",
+      "role": "ngo",
+      "ngoProjectIds": [
+        "proj-turkana-water"
+      ],
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "acct-ngo-himalaya",
+      "email": "prakash@himalayaenergy.org",
+      "name": "Prakash Gurung",
+      "organization": "Himalaya Resilient Energy",
+      "role": "ngo",
+      "ngoProjectIds": [
+        "proj-annapurna-grid"
+      ],
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "acct-ngo-dryland",
+      "email": "fatou@drylandharvest.org",
+      "name": "Fatou Ndiaye",
+      "organization": "Dryland Harvest Alliance",
+      "role": "ngo",
+      "ngoProjectIds": [
+        "proj-sahel-ag"
+      ],
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "acct-ngo-salud",
+      "email": "mateo@saludcordillera.org",
+      "name": "Dr. Mateo Quispe",
+      "organization": "Salud Cordillera Foundation",
+      "role": "ngo",
+      "ngoProjectIds": [
+        "proj-andean-health"
+      ],
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "acct-ngo-delta",
+      "email": "linh@deltafuturestrust.org",
+      "name": "Linh Tran",
+      "organization": "Delta Futures Trust",
+      "role": "ngo",
+      "ngoProjectIds": [
+        "proj-mekong-edu"
+      ],
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    },
+    {
+      "id": "acct-ngo-levant",
+      "email": "tariq@levantcivic.org",
+      "name": "Tariq Al-Mansoor",
+      "organization": "Levant Civic Shelter",
+      "role": "ngo",
+      "ngoProjectIds": [
+        "proj-jordan-housing"
+      ],
+      "passwordHash": null,
+      "claimed": false,
+      "createdAt": "2026-12-10T10:59:34.261Z"
+    }
+  ],
+  "authSessions": [],
+  "adminConfig": {
+    "passwordHash": null,
+    "claimedAt": null
+  }
+}
